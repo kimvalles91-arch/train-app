@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Join TRAIN Strength · Kim Valles Coaching, LLC</title>
+<meta name="description" content="Apply to join TRAIN Strength: beginner to intermediate strength training at home or in the gym, built and coached by Kim Valles.">
+<meta property="og:title" content="Join TRAIN Strength">
+<meta property="og:description" content="Strength training for life. Apply in about 2 minutes.">
+<meta property="og:url" content="https://train.kimvallescoaching.com/join">
+<meta name="theme-color" content="#0E0F12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:#0E0F12;color:#F4F5F7;font-family:Outfit,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+button,input,textarea{font-family:inherit;font-size:inherit;color:inherit}
+a{color:#8DB5FF}
+.app{max-width:460px;margin:0 auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;padding:22px 22px calc(28px + env(safe-area-inset-bottom))}
+.screen{display:none;flex:1;flex-direction:column;gap:24px}
+.screen.on{display:flex;animation:in .25s ease}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.brand{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:20px;font-weight:800;letter-spacing:.08em}
+.muted{color:#9499A3}.soft{color:#C9CDD4}
+.eyebrow{font-size:13px;letter-spacing:.14em;font-weight:700;color:#8DB5FF}
+h1{margin:0;font-size:30px;line-height:1.15;font-weight:800}
+.hero h1{font-size:40px;line-height:1.05}
+p{margin:0}
+.top{display:flex;align-items:center;gap:12px}
+.back{width:44px;height:44px;border-radius:12px;border:0;background:#181A1F;font-size:22px;cursor:pointer}
+.bar{flex:1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+.bar span{height:6px;border-radius:3px;background:#2A2E36;transition:background .2s}
+.bar span.f{background:#4C8DFF}
+.count{font-size:13px;color:#9499A3;min-width:34px;text-align:right}
+.head{display:flex;flex-direction:column;gap:8px}
+.head p{font-size:16px;color:#9499A3;line-height:1.4}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{display:flex;align-items:center;gap:14px;min-height:64px;padding:14px 16px;border-radius:16px;text-align:left;background:#181A1F;border:1px solid #2A2D34;cursor:pointer;width:100%}
+.opt b{display:block;font-size:17px}.opt small{display:block;font-size:14px;color:#9499A3;margin-top:2px}
+.opt .dot{margin-left:auto;width:22px;height:22px;border-radius:50%;border:2px solid #3A3E46;flex:0 0 auto}
+.opt.sel{background:rgba(76,141,255,.14);border:2px solid #4C8DFF;padding:13px 15px}
+.opt.sel .dot{border:6px solid #4C8DFF;background:#F4F5F7}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.day{height:68px;border-radius:14px;border:1px solid #2A2D34;background:#181A1F;color:#9499A3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:0;cursor:pointer;font-size:12px;font-weight:700;letter-spacing:.06em}
+.day i{font-style:normal;font-size:15px;font-weight:800;height:18px}
+.day.sel{background:#4C8DFF;border-color:#4C8DFF;color:#0E0F12}
+.card{background:#181A1F;border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.card span{font-size:15px;line-height:1.45}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.two .opt{justify-content:center;min-height:56px;font-size:17px;font-weight:700}
+label.f{display:flex;flex-direction:column;gap:6px}
+label.f>span{font-size:14px;font-weight:600;color:#C9CDD4}
+input[type=text],input[type=email],textarea{height:52px;border-radius:14px;border:1px solid #3A3E46;background:#181A1F;font-size:17px;padding:0 14px;outline:none}
+textarea{height:auto;padding:14px;resize:none;line-height:1.4;font-size:16px}
+input:focus,textarea:focus{border-color:#4C8DFF}
+.check{display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.45;color:#C9CDD4;cursor:pointer}
+.check input{width:22px;height:22px;margin:2px 0 0;accent-color:#4C8DFF;flex:0 0 auto}
+.cta{margin-top:auto;display:flex;flex-direction:column;gap:12px}
+.btn{width:100%;height:56px;border-radius:999px;border:0;background:#4C8DFF;color:#0E0F12;font-size:17px;font-weight:700;cursor:pointer}
+.btn:disabled{background:#2A2E36;color:#6B707A;cursor:default}
+.note{text-align:center;font-size:14px;color:#9499A3}
+.err{color:#FF8A8A;font-size:14px;text-align:center;min-height:18px}
+.pts{display:flex;flex-direction:column;gap:12px;margin-top:6px}
+.pt{display:flex;align-items:center;gap:12px;font-size:16px}
+.tick{width:28px;height:28px;border-radius:50%;background:#1D2B4A;color:#8DB5FF;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;flex:0 0 auto}
+.big{width:72px;height:72px;border-radius:50%;background:#4C8DFF;color:#0E0F12;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:800}
+.sugg{align-self:flex-start;margin-top:-6px;border:1px solid #4C8DFF;background:rgba(76,141,255,.14);border-radius:12px;padding:10px 14px;font-size:15px;text-align:left;cursor:pointer;min-height:44px}
+.sugg b{color:#8DB5FF}
+.mcard{border-radius:22px;background:#E8F0FF;color:#0E0F12;padding:22px;display:flex;flex-direction:column;gap:18px;margin-top:4px}
+.mc-lab{font-size:13px;font-weight:800;letter-spacing:.18em;color:#2B5FD9}
+.mc-name{display:flex;flex-direction:column;font-size:40px;line-height:.95;font-weight:900}
+.mc-name .blue{color:#2B5FD9}
+.mc-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.mc-lvl{font-size:15px;font-weight:600;color:#4A5060}
+.mc-price{display:flex;flex-direction:column;align-items:flex-end;white-space:nowrap;flex:0 0 auto}
+.mc-price b{font-size:26px;line-height:1;font-weight:900}
+.mc-price span{font-size:13px;font-weight:700}
+.incs{display:flex;flex-direction:column;gap:8px}
+.inc{display:flex;align-items:flex-start;gap:12px}
+.inc b{display:block;font-size:15px}
+.inc small{display:block;font-size:13px;color:#9499A3;margin-top:1px}
+.tick.sm{width:24px;height:24px;font-size:12px;margin-top:1px}
+.grp{background:#181A1F;border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.glab{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;font-weight:700}
+.gval{font-size:13px;font-weight:600;color:#8DB5FF}
+.chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.chips.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.chip{height:68px;border-radius:14px;border:1px solid #2A2D34;background:#0E0F12;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:0;transition:background .15s,border-color .15s}
+.chip b{font-size:22px;font-weight:800;line-height:1}
+.chip small{font-size:12px;color:#6B707A;font-weight:600}
+.chip.sel{background:rgba(76,141,255,.16);border:2px solid #4C8DFF}
+.chip.sel small{color:#8DB5FF}
+.sum{border:1px solid #2A3D66;background:rgba(76,141,255,.08);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.sum #avail-txt{font-size:20px;font-weight:800}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+</style>
+</head>
+<body>
+<main class="app">
+
+<!-- Welcome -->
+<section class="screen on hero" id="s-welcome" style="gap:18px">
+  <div class="brand"><span class="logo">TRAIN</span><span class="muted" style="font-size:13px">Kim Valles Coaching, LLC</span></div>
+  <div class="mcard">
+    <span class="mc-lab">MEMBERSHIP</span>
+    <div class="mc-name"><span>TRAIN</span><span class="blue">STRENGTH</span></div>
+    <div class="mc-foot"><span class="mc-lvl">Beginner + Intermediate</span><span class="mc-price"><b>$33</b><span>every 4 weeks</span></span></div>
+  </div>
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:14px">
+    <h1 style="font-size:26px;line-height:1.1">Build strength for life.</h1>
+    <span class="eyebrow" style="font-size:12px;letter-spacing:.16em">WHAT’S INCLUDED</span>
+    <div class="incs">
+      <div class="inc"><span class="tick sm">✓</span><span><b>A progressive block every 4 weeks</b><small>Built from the sets, reps and weights you log</small></span></div>
+      <div class="inc"><span class="tick sm">✓</span><span><b>Strength training program</b><small>3 days a week · 60-minute sessions</small></span></div>
+      <div class="inc"><span class="tick sm">✓</span><span><b>Weight target recommendations every week</b><small>Know exactly what to aim for</small></span></div>
+      <div class="inc"><span class="tick sm">✓</span><span><b>Video demonstrations for movements</b><small>Voiceover videos with cues by Kim</small></span></div>
+      <div class="inc"><span class="tick sm">✓</span><span><b>Progress tracking + journal</b><small>Own your strength training journey</small></span></div>
+      <div class="inc"><span class="tick sm">✓</span><span><b>Weekly report card</b><small>Your week in review, delivered by email on Sunday</small></span></div>
+    </div>
+  </div>
+  <div class="cta">
+    <button class="btn" type="button" data-go="1">Apply to join</button>
+    <span class="note">6 quick questions · about 2 minutes</span>
+  </div>
+</section>
+
+<!-- Q1 goal -->
+<section class="screen" data-q="1" data-key="goal">
+  <div class="top"><button class="back" type="button" aria-label="Back">‹</button><div class="bar"></div><span class="count">1 of 6</span></div>
+  <div class="head"><h1>What’s your main goal?</h1><p>Pick the one that matters most right now.</p></div>
+  <div class="opts">
+    <button class="opt" type="button" data-v="Lose body fat"><span><b>Lose body fat</b><small>Feel leaner and lighter</small></span><span class="dot"></span></button>
+    <button class="opt" type="button" data-v="Build muscle"><span><b>Build muscle</b><small>Get stronger and more defined</small></span><span class="dot"></span></button>
+    <button class="opt" type="button" data-v="Lose fat while building muscle"><span><b>Lose fat while building muscle</b><small>Body recomposition</small></span><span class="dot"></span></button>
+    <button class="opt" type="button" data-v="Feel healthier and move better"><span><b>Feel healthier and move better</b><small>Energy, mobility, longevity</small></span><span class="dot"></span></button>
+  </div>
+  <div class="cta"><button class="btn next" type="button" disabled>Next</button></div>
+</section>
+
+<!-- Q2 experience -->
+<section class="screen" data-q="2" data-key="experience">
+  <div class="top"><button class="back" type="button" aria-label="Back">‹</button><div class="bar"></div><span class="count">2 of 6</span></div>
+  <div class="head"><h1>Have you strength trained before?</h1><p>No wrong answer. This helps Kim start you at the right level.</p></div>
+  <div class="opts">
+    <button class="opt" type="button" data-v="Brand new"><span><b>Brand new</b><small>I’ve never lifted weights before</small></span><span class="dot"></span></button>
+    <button class="opt" type="button" data-v="A little"><span><b>A little</b><small>I’ve tried it, but not consistently</small></span><span class="dot"></span></button>
+    <button class="opt" type="button" data-v="Getting back into it"><span><b>Getting back into it</b><small>I used to train and took a break</small></span><span class="dot"></span></button>
+    <button class="opt" type="button" data-v="Yes, I’m comfortable"><span><b>Yes, I’m comfortable</b><small>I know my way around the weights</small></span><span class="dot"></span></button>
+  </div>
+  <div class="cta"><button class="btn next" type="button" disabled>Next</button></div>
+</section>
+
+<!-- Q3 where -->
+<section class="screen" data-q="3" data-key="where">
+  <div class="top"><button class="back" type="button" aria-label="Back">‹</button><div class="bar"></div><span class="count">3 of 6</span></div>
+  <div class="head"><h1>Where will you train?</h1><p>Every workout has a home option with dumbbells and bands.</p></div>
+  <div class="opts">
+    <button class="opt" type="button" data-v="Gym"><span><b>Gym</b><small>Machines, dumbbells, cables</small></span><span class="dot"></span></button>
+    <button class="opt" type="button" data-v="Home"><span><b>Home</b><small>Dumbbells and resistance bands</small></span><span class="dot"></span></button>
+    <button class="opt" type="button" data-v="Both"><span><b>Both</b><small>Depends on the day</small></span><span class="dot"></span></button>
+  </div>
+  <div class="cta"><button class="btn next" type="button" disabled>Next</button></div>
+</section>
+
+<!-- Q4 availability -->
+<section class="screen" data-q="4" data-key="avail">
+  <div class="top"><button class="back" type="button" aria-label="Back">‹</button><div class="bar"></div><span class="count">4 of 6</span></div>
+  <div class="head"><h1>How much time can you realistically train?</h1><p>TRAIN Strength runs 3 to 5 days a week. Be honest, it helps Kim set you up to succeed.</p></div>
+  <div class="grp">
+    <div class="glab"><span>Days per week</span><span class="gval" id="v-realDays"></span></div>
+    <div class="chips c3" data-f="realDays"><button class="chip" type="button" data-v="3"><b>3</b><small>days</small></button><button class="chip" type="button" data-v="4"><b>4</b><small>days</small></button><button class="chip" type="button" data-v="5+"><b>5+</b><small>days</small></button></div>
+  </div>
+  <div class="grp">
+    <div class="glab"><span>Minutes per workout</span><span class="gval" id="v-sessionLen"></span></div>
+    <div class="chips" data-f="sessionLen"><button class="chip" type="button" data-v="30 min"><b>30</b><small>min</small></button><button class="chip" type="button" data-v="45 min"><b>45</b><small>min</small></button><button class="chip" type="button" data-v="60 min"><b>60</b><small>min</small></button><button class="chip" type="button" data-v="60+ min"><b>60+</b><small>min</small></button></div>
+  </div>
+  <div class="sum" id="avail-sum" hidden><span class="eyebrow" style="font-size:12px">YOUR WEEK</span><span id="avail-txt"></span><span class="muted" style="font-size:14px;line-height:1.4">Kim builds your weekly plan around this.</span></div>
+  <div class="cta"><button class="btn next" type="button" disabled>Next</button></div>
+</section>
+
+<!-- Q4 days -->
+<section class="screen" data-q="5" data-key="days">
+  <div class="top"><button class="back" type="button" aria-label="Back">‹</button><div class="bar"></div><span class="count">5 of 6</span></div>
+  <div class="head"><h1 id="days-h">Which 3 days work best?</h1><p id="days-p">TRAIN Strength is 3 workouts a week. Treat them like appointments.</p></div>
+  <div class="days" id="days"></div>
+  <div class="card" id="week" hidden><span class="eyebrow">YOUR WEEK</span><span id="weektxt" style="white-space:pre-line"></span><span class="muted" style="font-size:14px">A rest day between workouts is ideal.</span></div>
+  <span class="note" id="daycount">Pick 3 days</span>
+  <div class="cta"><button class="btn next" type="button" disabled>Next</button></div>
+</section>
+
+<!-- Q6 injuries -->
+<section class="screen" data-q="6" data-key="injuryYN">
+  <div class="top"><button class="back" type="button" aria-label="Back">‹</button><div class="bar"></div><span class="count">6 of 6</span></div>
+  <div class="head"><h1>Any injuries or pain we should know about?</h1><p>Kim reads every answer.</p></div>
+  <div class="two">
+    <button class="opt" type="button" data-v="no">Nope, all good</button>
+    <button class="opt" type="button" data-v="yes">Yes</button>
+  </div>
+  <label class="f" id="injbox" hidden><span>Tell us a little more</span><textarea id="injuries" rows="4" maxlength="1500" placeholder="e.g. left knee gets sore on deep squats"></textarea></label>
+  <div class="card" style="flex-direction:row;gap:10px;align-items:flex-start"><b style="color:#8DB5FF">i</b><span class="muted" style="font-size:14px;line-height:1.4">If you have a medical condition, check with your doctor before starting a new exercise program.</span></div>
+  <div class="cta"><button class="btn next" type="button" disabled>Next</button></div>
+</section>
+
+<!-- Details -->
+<section class="screen" id="s-details">
+  <div class="top"><button class="back" type="button" aria-label="Back">‹</button><span class="muted" style="flex:1;font-size:15px">Last step</span></div>
+  <div class="head"><h1>Where should Kim reach you?</h1></div>
+  <form id="form" style="display:flex;flex-direction:column;gap:14px" novalidate>
+    <label class="f"><span>First and last name</span><input type="text" id="name" autocomplete="name" maxlength="80"></label>
+    <label class="f"><span>Email</span><input type="email" id="email" autocomplete="email" inputmode="email" maxlength="120"></label>
+    <button type="button" class="sugg" id="sugg" hidden></button>
+    <input class="hp" type="text" id="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+  </form>
+  <div class="card">
+    <span class="eyebrow">HOW YOUR MEMBERSHIP WORKS</span>
+    <span class="soft">Applying is free. If you’re approved, Kim emails you a link to join. TRAIN Strength is $33 every 4 weeks (Founding Member price) and renews until you cancel. Cancel online anytime.</span>
+  </div>
+  <label class="check"><input type="checkbox" id="agree"><span>I agree to the <a href="https://www.kimvallescoaching.com/terms" target="_blank" rel="noopener">Terms</a> and <a href="https://www.kimvallescoaching.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>, and understand the membership renews every 4 weeks until I cancel.</span></label>
+  <div class="cta"><div class="err" id="err"></div><button class="btn" type="button" id="send" disabled>Send my request</button></div>
+</section>
+
+<!-- Done -->
+<section class="screen" id="s-done">
+  <span class="logo">TRAIN</span>
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px">
+    <span class="big">✓</span>
+    <h1 id="donehead" style="font-size:34px;line-height:1.1">You’re in review.</h1>
+    <p class="soft" id="donetxt" style="font-size:17px;line-height:1.5">Thanks for your interest in TRAIN! Kim is reviewing your request and will be in touch soon.</p>
+    <div class="card" style="gap:12px">
+      <span class="eyebrow">WHAT HAPPENS NEXT</span>
+      <div class="pt" style="font-size:15px"><span class="tick" style="width:26px;height:26px;font-size:13px">1</span>Kim reads your answers.</div>
+      <div class="pt" style="font-size:15px"><span class="tick" style="width:26px;height:26px;font-size:13px">2</span>If it’s a fit, you get an email with your link to join.</div>
+      <div class="pt" style="font-size:15px"><span class="tick" style="width:26px;height:26px;font-size:13px">3</span>Join, and your TRAIN program arrives in your inbox.</div>
+    </div>
+  </div>
+  <div class="cta" style="margin-top:0;gap:6px"><span class="note">We’ll email you at <b id="doneemail" style="color:#F4F5F7"></b></span><span class="note">Wrong email? <a href="#" id="fixemail">Go back and fix it</a></span><span class="note">Check your inbox (and spam) for an email from Kim Valles Coaching, LLC.</span></div>
+</section>
+
+</main>
+<script>
+(function () {
+  var API = 'https://script.google.com/macros/s/AKfycbyXq5X8ng5u2oXHdXW9P5tjk3UhU64T3VHxKIWEApdkBy45q3FQNnEoVQ6Benvztuie/exec';
+  var A = { days: [] }, screens = [].slice.call(document.querySelectorAll('.screen')), cur = 0;
+  var $ = function (id) { return document.getElementById(id); };
+  function show(i) {
+    screens[cur].classList.remove('on'); cur = i; screens[cur].classList.add('on');
+    window.scrollTo(0, 0);
+    if (history.replaceState) history.replaceState(null, '', '#' + i);
+  }
+  // progress bars
+  document.querySelectorAll('[data-q]').forEach(function (s) {
+    var q = +s.dataset.q, bar = s.querySelector('.bar');
+    for (var i = 1; i <= 6; i++) { var b = document.createElement('span'); if (i <= q) b.className = 'f'; bar.appendChild(b); }
+  });
+  document.querySelectorAll('[data-go]').forEach(function (b) { b.onclick = function () { show(+b.dataset.go); }; });
+  document.querySelectorAll('.back').forEach(function (b) { b.onclick = function () { show(Math.max(0, cur - 1)); }; });
+  document.querySelectorAll('.next').forEach(function (b) { b.onclick = function () { show(cur + 1); }; });
+  // single-choice questions
+  document.querySelectorAll('[data-q]').forEach(function (s) {
+    var key = s.dataset.key, next = s.querySelector('.next');
+    s.querySelectorAll('.opt').forEach(function (o) {
+      o.onclick = function () {
+        s.querySelectorAll('.opt').forEach(function (x) { x.classList.toggle('sel', x === o); });
+        A[key] = o.dataset.v;
+        if (key === 'injuryYN') { $('injbox').hidden = o.dataset.v !== 'yes'; if (o.dataset.v === 'yes') $('injuries').focus(); updInj(); }
+        else next.disabled = false;
+      };
+    });
+  });
+  // availability: days per week + minutes per workout (both needed)
+  document.querySelectorAll('.chips').forEach(function (g) {
+    g.querySelectorAll('.chip').forEach(function (c) {
+      c.onclick = function () {
+        g.querySelectorAll('.chip').forEach(function (x) { x.classList.toggle('sel', x === c); });
+        A[g.dataset.f] = c.dataset.v;
+        $('v-' + g.dataset.f).textContent = g.dataset.f === 'realDays' ? c.dataset.v + ' days' : c.dataset.v;
+        var both = A.realDays && A.sessionLen;
+        document.querySelector('[data-key="avail"] .next').disabled = !both;
+        if (both) {
+          syncDays();
+          var t = parseInt(A.realDays, 10) * parseInt(A.sessionLen, 10), hr = Math.floor(t / 60), mn = t % 60, plus = /\+/.test(A.realDays + A.sessionLen);
+          $('avail-txt').textContent = (hr ? hr + (hr > 1 ? ' hours' : ' hour') : '') + (hr && mn ? ' ' : '') + (mn ? mn + ' min' : '') + (plus ? '+' : '') + ' of training a week';
+          $('avail-sum').hidden = false;
+        }
+      };
+    });
+  });
+  function updInj() {
+    var n = document.querySelector('[data-key="injuryYN"] .next');
+    n.disabled = !A.injuryYN || (A.injuryYN === 'yes' && !$('injuries').value.trim());
+  }
+  $('injuries').oninput = updInj;
+  // days: how many to pick comes from question 4 (2, 3, 4 or 5)
+  var D = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], SPLIT = { 3: ['Lower Body', 'Upper Body', 'Full Body'], 4: ['Lower Body A', 'Upper Body A', 'Lower Body B', 'Upper Body B'], 5: ['Lower Body A', 'Upper Body A', 'Full Body', 'Lower Body B', 'Upper Body B'] };
+  function need() { return Math.min(5, Math.max(3, parseInt(A.realDays, 10) || 3)); }
+  function drawDays() {
+    var n = need(), k = A.days.length;
+    document.querySelectorAll('.day').forEach(function (x, j) { var on = A.days.indexOf(D[j]) >= 0; x.classList.toggle('sel', on); x.querySelector('i').textContent = on ? '✓' : ''; });
+    $('daycount').textContent = k === n ? n + ' of ' + n + ' picked' : 'Pick ' + (n - k) + ' more';
+    $('week').hidden = k !== n;
+    $('weektxt').textContent = A.days.map(function (x, i) { return x + ' · ' + SPLIT[n][i]; }).join('\n');
+    document.querySelector('[data-key="days"] .next').disabled = k !== n;
+  }
+  window.syncDays = function () {
+    var n = need();
+    $('days-h').textContent = 'Which ' + n + ' days work best?';
+    $('days-p').textContent = 'Your program is built around ' + n + ' workouts a week. Treat them like appointments.';
+    if (A.days.length > n) A.days = A.days.slice(0, n);
+    drawDays();
+  };
+  D.forEach(function (d) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'day'; b.innerHTML = d.toUpperCase() + '<i></i>';
+    b.onclick = function () {
+      var i = A.days.indexOf(d);
+      if (i >= 0) A.days.splice(i, 1); else if (A.days.length < need()) A.days.push(d); else return;
+      A.days.sort(function (x, y) { return D.indexOf(x) - D.indexOf(y); });
+      drawDays();
+    };
+    $('days').appendChild(b);
+  });
+  // details
+  var DOMS = ['gmail.com', 'yahoo.com', 'hotmail.com', 'outlook.com', 'icloud.com', 'aol.com', 'me.com', 'live.com', 'msn.com', 'comcast.net', 'att.net', 'sbcglobal.net', 'protonmail.com', 'proton.me', 'ymail.com', 'mail.com', 'mac.com', 'gmx.com', 'hey.com', 'verizon.net', 'cox.net'];
+  function lev(a, b) { var d = [], i, j; for (i = 0; i <= a.length; i++) { d[i] = [i]; } for (j = 1; j <= b.length; j++) d[0][j] = j;
+    for (i = 1; i <= a.length; i++) for (j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; }
+  function suggest(v) {
+    var m = v.trim().toLowerCase().match(/^([^@\s]+)@([^@\s]+)$/); if (!m) return '';
+    var dom = m[2].replace(/\.(con|cmo|ocm|vom|comm|co|cm|om|c)$/, '.com');
+    if (DOMS.indexOf(m[2]) >= 0) return '';
+    var best = '', bd = 3;
+    DOMS.forEach(function (d) { var x = lev(dom, d); if (x < bd) { bd = x; best = d; } });
+    if (!best && dom !== m[2] && /\.com$/.test(dom)) best = dom;
+    return best && best !== m[2] ? m[1] + '@' + best : '';
+  }
+  function updSugg() { var g = suggest($('email').value); $('sugg').hidden = !g; if (g) { $('sugg').innerHTML = ''; $('sugg').appendChild(document.createTextNode('Did you mean ')); var b = document.createElement('b'); b.textContent = g; $('sugg').appendChild(b); $('sugg').appendChild(document.createTextNode('? Tap to fix')); $('sugg').dataset.v = g; } }
+  $('sugg').onclick = function () { $('email').value = $('sugg').dataset.v; $('sugg').hidden = true; updSend(); };
+  $('email').addEventListener('blur', updSugg);
+  $('email').addEventListener('input', function () { if (!$('sugg').hidden) updSugg(); });
+  $('fixemail').onclick = function (e) { e.preventDefault(); show(screens.length - 2); $('email').focus(); };
+  function okEmail(v) { return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v.trim()); }
+  function updSend() { $('send').disabled = !($('name').value.trim() && okEmail($('email').value) && $('agree').checked); $('err').textContent = ''; }
+  ['name', 'email'].forEach(function (k) { $(k).oninput = updSend; }); $('agree').onchange = updSend;
+  $('form').onsubmit = function (e) { e.preventDefault(); if (!$('send').disabled) $('send').click(); };
+  $('send').onclick = function () {
+    var btn = $('send'); btn.disabled = true; btn.textContent = 'Sending…';
+    var body = { action: 'apply', name: $('name').value.trim(), email: $('email').value.trim(), goal: A.goal, experience: A.experience, where: A.where,
+      days: A.days, realDays: A.realDays, sessionLen: A.sessionLen, injuries: A.injuryYN === 'yes' ? $('injuries').value.trim() : 'None', agree: true, website: $('website').value };
+    var tries = 0;
+    function post() {
+      tries++;
+      return fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(body) })
+        .then(function (r) { return r.json(); })
+        .then(function (r) {
+          // Google Sheets sometimes times out for a moment: try again once by itself (safe: a repeat is never added twice)
+          if (r.error && /^Server error/i.test(r.error) && tries < 3) return new Promise(function (ok) { setTimeout(ok, 2000); }).then(post);
+          return r;
+        }, function (e) { if (tries < 3) return new Promise(function (ok) { setTimeout(ok, 2000); }).then(post); throw e; });
+    }
+    post()
+      .then(function (r) {
+        if (r.error && /^Server error/i.test(r.error)) throw new Error('busy');
+        if (r.error) throw new Error(r.error);
+        var first = body.name.split(/\s+/)[0];
+        $('doneemail').textContent = body.email;
+        $('donehead').textContent = 'You’re in review, ' + first + '.';
+        if (r.already === 'approved') { $('donehead').textContent = 'You’re already approved, ' + first + '!'; $('donetxt').textContent = 'Check your inbox for Kim’s email with your link to join.'; }
+        else if (r.already === 'active') { $('donehead').textContent = 'You’re already a member, ' + first + '!'; $('donetxt').textContent = 'Your program link is in your welcome email. Can’t find it? Just reply to any email from Kim.'; }
+        show(screens.length - 1);
+      })
+      .catch(function (e) {
+        btn.disabled = false; btn.textContent = 'Send my request';
+        $('err').textContent = (e && e.message && !/fetch|network|JSON|busy/i.test(e.message)) ? e.message : 'Something went wrong on our end. Please wait a minute and tap Send my request again.';
+      });
+  };
+})();
+</script>
+</body>
+</html>
