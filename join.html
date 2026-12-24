@@ -274,7 +274,7 @@ input:focus,textarea:focus{border-color:#8DB0FF!important;box-shadow:0 0 0 4px r
 #s-welcome .pB .r:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to bottom,rgba(14,15,18,.12) 0,rgba(14,15,18,.18) 38%,rgba(14,15,18,.74) 64%,rgba(14,15,18,.86) 100%)}
 #s-welcome .pB .r1{min-height:460px}
 #s-welcome .pB .r1 img{object-position:50% 34%}
-#s-welcome .pB .r2 img{height:80%;object-position:46% 60%;filter:saturate(.88) brightness(.86)}
+#s-welcome .pB .r2 img{height:80%;object-position:46% 60%;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 74%,transparent 99%);mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 74%,transparent 99%)}
 #s-welcome .pB .r3 img{height:76%;object-position:12% 50%}
 #s-welcome .pB .r3{min-height:420px}
 #s-welcome .pB b{font-weight:400;color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.6)}
@@ -282,6 +282,19 @@ input:focus,textarea:focus{border-color:#8DB0FF!important;box-shadow:0 0 0 4px r
 #s-welcome .pB p{text-wrap:balance;color:#DDE1E8;font-weight:400;text-shadow:0 1px 10px rgba(0,0,0,.7)}
 @media (min-width:520px){#s-welcome .w-photo{-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent 99%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 70%,transparent 99%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent);mask-composite:intersect}#s-welcome .pB .r img{-webkit-mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 62%,transparent 98%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 62%,transparent 98%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent);mask-composite:intersect}#s-welcome .pB .r:after{background:radial-gradient(60% 45% at 50% 84%,rgba(14,15,18,.72),rgba(14,15,18,0))}}
 .w3-s span{text-wrap:balance}
+/* brighter food photo */
+#s-welcome .pB .r2:after{background:linear-gradient(to bottom,rgba(14,15,18,0) 0,rgba(14,15,18,0) 50%,rgba(14,15,18,.62) 70%,rgba(14,15,18,.86) 100%)}
+@media (min-width:520px){#s-welcome .pB .r2 img{-webkit-mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 74%,transparent 99%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 74%,transparent 99%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent)}#s-welcome .pB .r2:after{background:linear-gradient(to bottom,rgba(14,15,18,0) 0,rgba(14,15,18,0) 50%,rgba(14,15,18,.62) 70%,rgba(14,15,18,.86) 100%)}}
+/* TOP v5 (Dec 23): matches the first carousel slide. THE TRAIN PLATFORM alone up top, no bubble, title right below the knees */
+#s-welcome .w-top{padding-top:14px}
+#s-welcome .w-mark{font-size:clamp(14px,4.3vw,17px);letter-spacing:.22em;padding-left:.22em;color:#F4F5F7;white-space:nowrap}
+#s-welcome .w-rule{width:22px}
+#s-welcome .w-photo{height:auto;aspect-ratio:10/13;margin-top:10px;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 17%,#000 74%,rgba(0,0,0,.75) 84%,rgba(0,0,0,.25) 92%,transparent 99%);mask-image:linear-gradient(to bottom,transparent 0,#000 17%,#000 74%,rgba(0,0,0,.75) 84%,rgba(0,0,0,.25) 92%,transparent 99%)}
+#s-welcome .w-photo:before,#s-welcome .w-photo:after{display:none}
+#s-welcome .w-photo img{object-position:50% 0}
+#s-welcome .w-photo + .w-body{margin-top:-24%}
+#s-welcome .w-by{margin-top:26px;font-size:16px;font-weight:400;color:#DDE3EE}
+@media (min-width:520px){#s-welcome .w-photo{-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 17%,#000 74%,rgba(0,0,0,.75) 84%,rgba(0,0,0,.25) 92%,transparent 99%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(to bottom,transparent 0,#000 17%,#000 74%,rgba(0,0,0,.75) 84%,rgba(0,0,0,.25) 92%,transparent 99%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent)}}
 </style>
 </head>
 <body>
@@ -290,11 +303,12 @@ input:focus,textarea:focus{border-color:#8DB0FF!important;box-shadow:0 0 0 4px r
 <!-- Welcome -->
 <section class="screen on hero" id="s-welcome">
   <div class="w-orb" aria-hidden="true"></div><div class="w-orb2" aria-hidden="true"></div>
-  <div class="w-top"><div class="w-mark"><span class="w-rule"></span>TRAIN<span class="w-rule"></span></div><div class="w-by">Kim Valles Coaching, LLC</div></div>
-  <div class="w-photo"><img src="waitlist_hero.jpg" alt="Kim Valles pressing a kettlebell overhead" width="900" height="1350"><span class="w-chip w2-chip w-chip-top">STRENGTH TRAINING MEMBERSHIP</span></div>
+  <div class="w-top"><div class="w-mark"><span class="w-rule"></span>THE TRAIN PLATFORM<span class="w-rule"></span></div></div>
+  <div class="w-photo"><img src="waitlist_hero.jpg" alt="Kim Valles pressing a kettlebell overhead" width="900" height="1350"></div>
   <div class="w-body">
     <h1 class="w-h">TRAIN<span>Strength</span></h1>
     <p class="w-lead w-yb"><b>Your body -</b><span>Your lifelong investment.</span></p>
+    <div class="w-by">Kim Valles Coaching, LLC</div>
     <div class="pB">
       <div class="r r1"><img src="waitlist_blueprint.jpg" alt="Kim Valles from behind, holding a loaded barbell" loading="lazy"><b><span class="pn">1.</span>TRAIN</b><i></i><p>A strength program built on progressive overload and personalized to your goals, equipment and time</p></div>
       <div class="r r2"><img src="pillar_nutrition.jpg" alt="Green Goddess Chicken Polly Pocket, one of Kim’s recipes" loading="lazy"><b><span class="pn">2.</span>NUTRITION</b><i></i><p>Education, guidance and recipes built around foods you love</p></div>
@@ -303,14 +317,15 @@ input:focus,textarea:focus{border-color:#8DB0FF!important;box-shadow:0 0 0 4px r
     <div class="w3-car">
       <div class="w3-h"><b>INSIDE TRAIN</b><i></i></div>
       <div class="w3-track" id="w3track">
+        <figure class="w3-s"><img src="app_3_today.jpg" alt="TRAIN app: Your week, planned" width="560" height="875" loading="lazy"><figcaption><b>Your week, planned</b><span>Pick your days and TRAIN lays out your week.</span></figcaption></figure>
         <figure class="w3-s"><img src="app_1_workout.jpg" alt="TRAIN app: Every workout, guided" width="560" height="875" loading="lazy"><figcaption><b>Every workout, guided</b><span>Your whole workout at a glance, with video demos.</span></figcaption></figure>
         <figure class="w3-s"><img src="app_6_formdemos.jpg" alt="TRAIN: Form demos on every movement" width="560" height="875" loading="lazy"><figcaption><b>Form demos on every movement</b><span>Easier, standard and harder versions.</span></figcaption></figure>
-        <figure class="w3-s"><img src="app_3_today.jpg" alt="TRAIN app: Your week, planned" width="560" height="875" loading="lazy"><figcaption><b>Your week, planned</b><span>Pick your days and TRAIN lays out your week.</span></figcaption></figure>
+        <figure class="w3-s"><img src="app_8_nutrition.jpg" alt="TRAIN: Recipes from my kitchen" width="560" height="875" loading="lazy"><figcaption><b>Recipes from my kitchen</b><span>Macros on every one. Tap for the full recipe.</span></figcaption></figure>
+        <figure class="w3-s"><img src="app_7_recover.jpg" alt="TRAIN: Recover well, TRAIN better" width="560" height="875" loading="lazy"><figcaption><b>Recover well, TRAIN better</b><span>Stretching videos with Kim and rest-day plans.</span></figcaption></figure>
         <figure class="w3-s"><img src="app_4_blocks.jpg" alt="TRAIN app: Progress you can see" width="560" height="875" loading="lazy"><figcaption><b>Progress you can see</b><span>Each 4-week block builds, recovers, then peaks.</span></figcaption></figure>
         <figure class="w3-s"><img src="app_5_checkin.jpg" alt="TRAIN app: TRAIN with awareness" width="560" height="875" loading="lazy"><figcaption><b>TRAIN with awareness</b><span>A quick check-in before every workout.</span></figcaption></figure>
-        <figure class="w3-s"><img src="app_7_recover.jpg" alt="TRAIN: Recover well, TRAIN better" width="560" height="875" loading="lazy"><figcaption><b>Recover well, TRAIN better</b><span>Stretching videos with Kim and rest-day plans.</span></figcaption></figure>
       </div>
-      <div class="w3-dots" id="w3dots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="w3-dots" id="w3dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     </div>
     <div class="w2-how">
       <div class="w3-h"><b>HOW IT WORKS</b><i></i></div>
