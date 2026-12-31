@@ -374,6 +374,10 @@ input:focus,textarea:focus{border-color:#8DB0FF!important;box-shadow:0 0 0 4px r
 .wyg .wr span{display:block;margin-top:5px;font-size:15.5px;line-height:1.5;font-weight:300;color:#C9CDD4;text-wrap:pretty}
 .wyg .price{margin-top:24px;text-align:center;font-size:15px;color:#A9B0BE;text-wrap:balance}
 .wyg .price b{color:#F4F5F7;font-size:30px;font-weight:700;margin-right:6px}
+/* Question 1 only */
+.q1note{display:flex;flex-direction:column;gap:2px;font-size:15px;line-height:1.45}
+.q1note p{color:#C9CDD4}
+.q1note a{align-self:flex-start;padding:8px 0;color:#A9C2FF;text-underline-offset:3px}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -383,6 +387,7 @@ input:focus,textarea:focus{border-color:#8DB0FF!important;box-shadow:0 0 0 4px r
 <!-- Q1 avail -->
 <section class="screen on" data-q="1" data-key="avail">
   <div class="top"><button class="back" type="button" aria-label="Back">‹</button><div class="bar"></div><span class="count">1 of 7</span></div>
+  <div class="q1note"><p>7 quick questions, about 2 minutes, then book your call with Kim.</p><a href="/blueprint">New here? Read about The Blueprint first</a></div>
   <div class="head"><h1>How much time can you realistically TRAIN?</h1><p>Choose what truly fits your life.</p></div>
   <div class="grp">
     <div class="glab"><span>Days per week</span><span class="gval" id="v-realDays"></span></div>
@@ -494,7 +499,7 @@ input:focus,textarea:focus{border-color:#8DB0FF!important;box-shadow:0 0 0 4px r
     <span class="eyebrow" id="membhead">HOW THE BLUEPRINT WORKS</span>
     <span class="soft" id="membtxt">Applying and your onboarding call are free. If The Blueprint is a good fit, Kim sends you your payment link personally: $150 a month, renews monthly until you cancel. Cancel anytime.</span>
   </div>
-  <label class="check"><input type="checkbox" id="agree"><span>I agree to the <a href="https://www.kimvallescoaching.com/terms" target="_blank" rel="noopener">Terms</a> and <a href="https://www.kimvallescoaching.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>, and understand the membership renews monthly until I cancel.</span></label>
+  <label class="check"><input type="checkbox" id="agree"><span>I agree to the <a href="https://train.kimvallescoaching.com/terms" target="_blank" rel="noopener">Terms</a> and <a href="https://train.kimvallescoaching.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>, and understand the membership renews monthly until I cancel.</span></label>
   <div class="cta"><div class="err" id="err"></div><button class="btn" type="button" id="send" disabled>Send my request</button></div>
 </section>
 
