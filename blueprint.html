@@ -2,762 +2,334 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-
-
-
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Join The Blueprint · TRAIN</title>
-<meta name="description" content="Apply for The Blueprint: a 12-week strength training group for 25 women with Kim Valles, starting January 11, 2027.">
-<meta property="og:title" content="Join The Blueprint · TRAIN">
-<meta property="og:description" content="12 weeks. 25 women. We start January 11. Apply in about 2 minutes.">
+<title>The Blueprint · 12-week strength program for women · TRAIN</title>
+<meta name="description" content="The Blueprint: a 12-week beginner strength training program for women with Kim Valles. Starts January 11, 2027. $150 a month, cancel anytime.">
+<meta property="og:title" content="The Blueprint · 12 weeks of strength training with Kim">
+<meta property="og:description" content="A 12-week beginner strength program for women. Starts Jan 11 · $150/month.">
 <meta property="og:url" content="https://train.kimvallescoaching.com/blueprint">
-<meta property="og:image" content="https://train.kimvallescoaching.com/waitlist_blueprint.jpg">
+<meta property="og:image" content="https://train.kimvallescoaching.com/hero_blueprint.jpg">
 <meta name="theme-color" content="#0E0F12">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Urbanist:wght@600;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Urbanist:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet">
 <style>
+:root{--ink:#0E0F12;--ink2:#15171B;--line:#24272D;--txt:#F4F5F7;--mut:#A3A7B0;--blue:#4C8DFF;--blue2:#8DB5FF}
 *{box-sizing:border-box}
-html,body{margin:0;background:#0E0F12;color:#F4F5F7;font-family:Outfit,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-button,input,textarea{font-family:inherit;font-size:inherit;color:inherit}
-a{color:#8DB5FF}
-.app{max-width:460px;margin:0 auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;padding:22px 22px calc(28px + env(safe-area-inset-bottom))}
-.screen{display:none;flex:1;flex-direction:column;gap:24px}
-.screen.on{display:flex;animation:in .25s ease}
-@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.brand{display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:20px;font-weight:800;letter-spacing:.08em}
-.muted{color:#9499A3}.soft{color:#C9CDD4}
-.eyebrow{font-size:13px;letter-spacing:.14em;font-weight:700;color:#8DB5FF}
-h1{margin:0;font-size:30px;line-height:1.15;font-weight:800}
-.hero h1{font-size:40px;line-height:1.05}
-p{margin:0}
-.top{display:flex;align-items:center;gap:12px}
-.back{width:44px;height:44px;border-radius:12px;border:0;background:#181A1F;font-size:22px;cursor:pointer}
-.bar{flex:1;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
-.bar span{height:6px;border-radius:3px;background:#2A2E36;transition:background .2s}
-.bar span.f{background:#4C8DFF}
-.count{font-size:13px;color:#9499A3;min-width:34px;text-align:right}
-.head{display:flex;flex-direction:column;gap:8px}
-.head p{font-size:16px;color:#9499A3;line-height:1.4}
-.opts{display:flex;flex-direction:column;gap:10px}
-.opt{display:flex;align-items:center;gap:14px;min-height:64px;padding:14px 16px;border-radius:16px;text-align:left;background:#181A1F;border:1px solid #2A2D34;cursor:pointer;width:100%}
-.opt b{display:block;font-size:17px}.opt small{display:block;font-size:14px;color:#9499A3;margin-top:2px}
-.opt .dot{margin-left:auto;width:22px;height:22px;border-radius:50%;border:2px solid #3A3E46;flex:0 0 auto}
-.opt.sel{background:rgba(76,141,255,.14);border:2px solid #4C8DFF;padding:13px 15px}
-.opt.sel .dot{border:6px solid #4C8DFF;background:#F4F5F7}
-.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
-.day{height:68px;border-radius:14px;border:1px solid #2A2D34;background:#181A1F;color:#9499A3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:0;cursor:pointer;font-size:12px;font-weight:700;letter-spacing:.06em}
-.day i{font-style:normal;font-size:15px;font-weight:800;height:18px}
-.day.sel{background:#4C8DFF;border-color:#4C8DFF;color:#0E0F12}
-.card{background:#181A1F;border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
-.card span{font-size:15px;line-height:1.45}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.two .opt{justify-content:center;min-height:56px;font-size:17px;font-weight:700}
-label.f{display:flex;flex-direction:column;gap:6px}
-label.f>span{font-size:14px;font-weight:600;color:#C9CDD4}
-input[type=text],input[type=email],textarea{height:52px;border-radius:14px;border:1px solid #3A3E46;background:#181A1F;font-size:17px;padding:0 14px;outline:none}
-textarea{height:auto;padding:14px;resize:none;line-height:1.4;font-size:16px}
-input:focus,textarea:focus{border-color:#4C8DFF}
-.check{display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.45;color:#C9CDD4;cursor:pointer}
-.check input{width:22px;height:22px;margin:2px 0 0;accent-color:#4C8DFF;flex:0 0 auto}
-.cta{margin-top:auto;display:flex;flex-direction:column;gap:12px}
-.btn{width:100%;height:56px;border-radius:999px;border:0;background:#4C8DFF;color:#0E0F12;font-size:17px;font-weight:700;cursor:pointer}
-.btn:disabled{background:#2A2E36;color:#6B707A;cursor:default}
-.note{text-align:center;font-size:14px;color:#9499A3}
-.err{color:#FF8A8A;font-size:14px;text-align:center;min-height:18px}
-.pts{display:flex;flex-direction:column;gap:12px;margin-top:6px}
-.pt{display:flex;align-items:center;gap:12px;font-size:16px}
-.tick{width:28px;height:28px;border-radius:50%;background:#1D2B4A;color:#8DB5FF;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;flex:0 0 auto}
-.big{width:72px;height:72px;border-radius:50%;background:#4C8DFF;color:#0E0F12;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:800}
-.sugg{align-self:flex-start;margin-top:-6px;border:1px solid #4C8DFF;background:rgba(76,141,255,.14);border-radius:12px;padding:10px 14px;font-size:15px;text-align:left;cursor:pointer;min-height:44px}
-.sugg b{color:#8DB5FF}
-.mcard{position:relative;overflow:hidden;border-radius:24px;background:#E8F0FF;color:#0E0F12;padding:20px 22px;aspect-ratio:1.586;box-sizing:border-box;display:flex;flex-direction:column;margin-top:4px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
-.mc-helix{position:absolute;inset:0;pointer-events:none}
-.mc-helix svg{display:block;width:100%;height:100%}
-.mc-top,.mc-name,.mc-lvl,.mc-price{position:relative}
-.mc-top{display:flex;justify-content:space-between;align-items:center}
-.mc-lab{font-size:12px;font-weight:800;letter-spacing:.2em;color:#2B5FD9}
-.mc-by{font-size:12px;font-weight:600;color:#7A8090}
-.mc-name{margin-top:auto;display:flex;flex-direction:column;font-size:44px;line-height:.9;font-weight:900}
-.mc-name .blue{color:#2B5FD9}
-.mc-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;margin-top:12px}
-.mc-lvl{font-size:13px;font-weight:600;color:#4A5060;margin-top:8px}
-.mc-price{display:flex;align-items:baseline;gap:6px;white-space:nowrap;line-height:1;margin-top:10px}
-.mc-price b{font-size:26px;font-weight:900;color:#2B5FD9}
-.mc-price span{font-size:13px;font-weight:700;color:#8A90A0}
-.incs{display:flex;flex-direction:column;gap:8px}
-.inc{display:flex;align-items:flex-start;gap:12px}
-.inc b{display:block;font-size:15px}
-.inc small{display:block;font-size:13px;color:#9499A3;margin-top:1px}
-.tick.sm{width:24px;height:24px;font-size:12px;margin-top:1px}
-.grp{background:#181A1F;border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:12px}
-.glab{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;font-weight:700}
-.gval{font-size:13px;font-weight:600;color:#8DB5FF}
-.chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.chips.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.chip{height:68px;border-radius:14px;border:1px solid #2A2D34;background:#0E0F12;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:0;transition:background .15s,border-color .15s}
-.chip b{font-size:22px;font-weight:800;line-height:1}
-.chip small{font-size:12px;color:#6B707A;font-weight:600}
-.chip.sel{background:rgba(76,141,255,.16);border:2px solid #4C8DFF}
-.chip.sel small{color:#8DB5FF}
-.sum{border:1px solid #2A3D66;background:rgba(76,141,255,.08);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
-.sum #avail-txt{font-size:20px;font-weight:800}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--txt);font-family:Outfit,system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.w{max-width:1080px;margin:0 auto;padding:0 24px}
+.k{font-size:12px;letter-spacing:.2em;font-weight:600;color:var(--blue2);text-transform:uppercase}
+.h2{font:700 clamp(32px,4.6vw,48px)/1.08 Urbanist,Outfit,sans-serif;letter-spacing:-.025em;margin:14px 0 0}
+.h2 i{font-weight:500;color:var(--blue2)}
+.p{color:var(--mut);font-size:17.5px;margin:18px 0 0;max-width:560px}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 28px;border-radius:999px;background:var(--blue);color:#fff;font-weight:600;font-size:16px;transition:transform .15s ease,background .15s ease}
+.btn:hover{background:#3C7DF0;transform:translateY(-1px)}
+.btn.o{background:transparent;color:var(--txt);box-shadow:inset 0 0 0 1px #3A3E46}
+.btn.o:hover{box-shadow:inset 0 0 0 1px var(--blue2);background:transparent}
+.row{display:flex;flex-wrap:wrap;gap:10px}
 
-/* SOFT v1: softer, more feminine finish (same cobalt family, lighter weights, rounder shapes) */
-h1{font-weight:700!important;letter-spacing:-.005em}
-.hero h1{font-weight:700!important}
-.logo{font-weight:700!important;letter-spacing:.22em!important;font-size:17px!important}
-.eyebrow{font-weight:600!important;letter-spacing:.22em!important;color:#9DB8F5!important}
-.mcard{background:#EEF3FF!important;border-radius:28px!important;box-shadow:0 22px 50px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.7) inset!important}
-.mc-lab{font-weight:700!important;letter-spacing:.26em!important;color:#6E8FE8!important;font-size:11px!important}
-.mc-by{color:#8E93A3!important;font-weight:500!important}
-.mc-name{font-weight:800!important;font-size:42px!important;letter-spacing:.005em}
-.mc-name .blue{color:#5B83EA!important}
-.mc-lvl{font-weight:500!important;color:#5A6072!important}
-.mc-price b{color:#5B83EA!important;font-weight:800!important}
-.mc-price span{color:#9AA0AE!important;font-weight:600!important}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(14,15,18,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;height:68px}
+.logo{font-weight:700;letter-spacing:.08em;font-size:clamp(11.5px,3.6vw,17px);line-height:1.25;white-space:nowrap}
+.logo small{display:block;margin-top:3px;font-weight:500;font-size:clamp(10.5px,2.9vw,13px);letter-spacing:.08em;color:#C9CDD4}
+.nav .btn{flex:none;height:40px;padding:0 20px;font-size:14px}
 
-.btn{background:#6E9BFF!important;color:#0D1733!important;font-weight:600!important;letter-spacing:.01em;box-shadow:0 10px 24px rgba(110,155,255,.22)}
-.btn:disabled{background:#262A33!important;color:#6B707A!important;box-shadow:none}
-.opt{border-radius:20px!important;border-color:#2A2E38!important}
-.opt b{font-weight:600!important}
-.opt.sel{background:rgba(110,155,255,.10)!important;border-color:#8DB0FF!important;box-shadow:0 0 0 4px rgba(110,155,255,.08)}
-.opt.sel .dot{border-color:#8DB0FF!important}
-.tick{background:rgba(110,155,255,.14)!important;color:#A9C2FF!important}
-.inc b{font-weight:600!important}
-.bar span.f{background:#8DB0FF!important}
-.day{border-radius:18px!important;font-weight:600!important}
-.day.sel{background:#8DB0FF!important;border-color:#8DB0FF!important;color:#0D1733!important}
-.chip{border-radius:18px!important}.chip b{font-weight:700!important}
-.chip.sel{background:rgba(110,155,255,.12)!important;border-color:#8DB0FF!important}
-.grp,.card,.sum{border-radius:22px!important}
-.back{border-radius:14px!important}
-.big{background:#8DB0FF!important;color:#0D1733!important}
-input[type=text],input[type=email],textarea{border-radius:16px!important}
-input:focus,textarea:focus{border-color:#8DB0FF!important}
-.check input{accent-color:#8DB0FF}
-a{color:#A9C2FF}
-/* WELCOME N2 v1: soft glow */
-html,body{overflow-x:hidden}
-.app{position:relative;overflow-x:clip}
-#s-welcome{position:relative;gap:0}
-#s-welcome > *{position:relative;z-index:1}
-#s-welcome .w-orb,#s-welcome .w-orb2{position:absolute;z-index:0;border-radius:50%;pointer-events:none}
-#s-welcome .w-orb{width:440px;height:440px;background:#4C7BE8;filter:blur(110px);opacity:.28;top:-250px;left:50%;margin-left:-260px}
-#s-welcome .w-orb2{width:260px;height:260px;background:#9DB8F5;filter:blur(100px);opacity:.14;top:40px;right:-60px}
-.w-top{display:flex;flex-direction:column;align-items:center;gap:8px;padding-top:6px}
-.w-mark{display:flex;align-items:center;gap:12px;font-size:14px;letter-spacing:.34em;font-weight:500;color:#DDE3EE;padding-left:.34em}
-.w-rule{width:30px;height:1px;background:#4A5368}
-.w-by{font-size:12px;color:#8E93A3;font-weight:300;letter-spacing:.04em}
-.w-body{display:flex;flex-direction:column;margin-top:40px}
-.w-chip{align-self:flex-start;font-size:11px;letter-spacing:.22em;color:#CFDDFF;background:rgba(157,184,245,.12);border:1px solid rgba(157,184,245,.25);padding:7px 12px;border-radius:999px;font-weight:500}
-.w-h{margin:16px 0 0!important;font-size:48px!important;line-height:.98!important;font-weight:600!important;letter-spacing:-.01em}
-.w-h span{display:block;font-weight:300;color:#B8CCFA}
-.w-price{margin-top:16px;font-size:15px;color:#9499A3;font-weight:300}
-.w-price b{color:#F4F5F7;font-weight:600;font-size:22px;margin-right:4px}
-.w-lead{margin:26px 0 12px!important;font-size:20px;font-weight:300;color:#DDE3EE}
-.w-grid{display:flex;flex-direction:column;gap:18px;margin-top:4px}
-#s-welcome .wt{display:grid!important;grid-template-columns:52px 1fr;grid-template-rows:auto auto;column-gap:14px;row-gap:2px;align-items:center!important;text-align:left!important;background:none!important;border:0!important;border-radius:0!important;padding:0!important}
-#s-welcome .wt .wi{grid-row:1 / span 2;margin:0!important;align-self:center}
-#s-welcome .wt b{align-self:end;font-size:16px}
-#s-welcome .wt small{align-self:start;font-size:13.5px}
-.wt{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.07);border-radius:20px;padding:18px 12px 16px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}
-.wi{width:52px;height:52px;display:flex;align-items:center;justify-content:center;position:relative;margin-bottom:2px}
-.wi:before{content:'';position:absolute;inset:6px;border-radius:50%;background:#6E9BFF;filter:blur(14px);opacity:.45}
-.wi svg{position:relative;width:30px;height:30px}
-.wt b{font-size:14px;font-weight:500;line-height:1.25;color:#F4F5F7}
-.wt small{font-size:12px;color:#8A90A0;font-weight:300;line-height:1.4}
-#s-welcome .cta{margin-top:28px}
-.plans{display:flex;flex-direction:column;gap:14px;margin-top:6px}
-.plan{all:unset;box-sizing:border-box;display:block;width:100%;cursor:pointer;border-radius:22px;padding:18px 18px 16px;background:rgba(255,255,255,.035);border:1px solid rgba(157,184,245,.18);transition:border-color .2s,background .2s,box-shadow .2s;position:relative}
-.plan:focus-visible{outline:2px solid #6E9BFF;outline-offset:3px}
-.plan[aria-checked="true"]{background:linear-gradient(180deg,rgba(110,155,255,.16),rgba(110,155,255,.05));border-color:#6E9BFF;box-shadow:0 12px 30px -16px rgba(76,141,255,.7)}
-.pl-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.pl-name{font-size:19px;font-weight:600;color:#F4F5F7}
-.pl-badge{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:#0D1733;background:#9DB8F5;padding:5px 10px;border-radius:999px;white-space:nowrap}
-.pl-badge.plus{background:rgba(157,184,245,.14);color:#CFDDFF;border:1px solid rgba(157,184,245,.35)}
-.pl-price{margin-top:6px;font-size:14px;color:#9499A3;font-weight:300}
-.pl-price b{font-size:22px;font-weight:600;color:#F4F5F7;margin-right:4px}
-.plan ul{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
-.plan li{display:flex;gap:9px;align-items:flex-start;font-size:14px;line-height:1.4;color:#DDE3EE;font-weight:300}
-.plan li svg{flex:none;margin-top:2px}
-.pl-foot{margin-top:12px;font-size:12px;color:#8E93A3;font-weight:300}
-#startbtn:disabled{opacity:.45}
+/* hero: text laid over the photo */
+.hero{position:relative;min-height:calc(100vh - 68px);min-height:calc(100svh - 68px);display:flex;align-items:flex-end;background:#0E0F12;overflow:hidden}
+.hero-ph{position:absolute;top:0;right:0;bottom:0;width:58%;background:#1C1F26 url('hero_blueprint.jpg') 50% 20%/cover no-repeat;}
+.hero-ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0E0F12 0%,rgba(14,15,18,.75) 20%,rgba(14,15,18,.25) 42%,rgba(14,15,18,0) 60%)}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:30%;z-index:0;background:linear-gradient(180deg,rgba(14,15,18,0),#0E0F12)}
+.hero .w{position:relative;z-index:1;width:100%;padding-bottom:72px}
+.hero-txt{max-width:560px}
+.hero h1{white-space:nowrap;font:800 clamp(44px,7.4vw,92px)/1 Urbanist,Outfit,sans-serif;letter-spacing:-.04em;margin:18px 0 0}
+.hero h1 i{font-weight:500;color:var(--blue2)}
+.hero .p{font-size:19px;max-width:470px;color:#D6D9DF}
+.facts{display:flex;flex-wrap:wrap;gap:0;margin:28px 0 32px;color:var(--txt);font-size:15px;font-weight:500}
+.facts span{padding:0 16px;border-left:1px solid rgba(244,245,247,.25)}
+.facts span:first-child{padding-left:0;border-left:0}
+.nav{background:rgba(14,15,18,.55)!important}
+/* statement + numbers */
+.stmt{padding:96px 0;border-top:1px solid var(--line)}
+.stmt p{font:500 clamp(26px,3.4vw,38px)/1.3 Urbanist,Outfit,sans-serif;letter-spacing:-.015em;margin:0;max-width:900px}
+.stmt p em{font-style:normal;color:var(--blue2)}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);margin-top:64px;border-top:1px solid var(--line)}
+.nums div{padding:26px 0 0}
+.nums b{display:block;font:700 44px/1 Urbanist,Outfit,sans-serif;letter-spacing:-.02em}
+.nums span{display:block;margin-top:10px;color:var(--mut);font-size:15px}
 
-.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+/* what you get */
+.get{padding:88px 0;border-top:1px solid var(--line)}
+.fx{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px}
+.th{position:relative;overflow:hidden;aspect-ratio:1.6;border-radius:20px;background:#15181F;border:1px solid rgba(141,177,255,.18)}
+.th i{position:absolute;top:0;height:100%;aspect-ratio:1.6;left:var(--l,50%);transform:translateX(calc(var(--l,50%)*-1));background:no-repeat}
+.th svg{position:absolute;top:0;left:var(--l,50%);height:101.5%;aspect-ratio:1.6;transform:translateX(calc(var(--l,50%)*-1));display:block}
+.th svg text{font-family:Urbanist,Outfit,sans-serif;font-weight:600;fill:#F4F5F7}
+.th .c1{font-size:17px;font-weight:700}.th .c2{font-size:13px;fill:#A9C4FF}.th .c3{font-size:10.5px;fill:#8E97A8}.th .c4{font-size:12.5px;fill:#C9D6F5}.th .c5{font-size:14px;font-weight:700}.th .c6{font-size:11.5px;fill:#A9C4FF}
+.th.bb i{background-image:url('hero_full.jpg');background-size:100% auto;background-position:0 17%}
+.th.sf i{background-image:url('learn_together.jpg');background-size:113.6% auto;background-position:12.5% 32%}
+.fx h3{margin:16px 0 0;font:600 20px/1.25 Urbanist,Outfit,sans-serif}
+.fx p{margin:6px 0 0;color:#C9CDD4;font-size:16px;line-height:1.5;text-wrap:pretty}
 
-/* WELCOME v2 */
-#s-welcome .w2-chip{white-space:nowrap;letter-spacing:.12em;font-size:10.5px;padding:7px 11px;}
-@media (max-width:380px){#s-welcome .w2-chip{letter-spacing:.07em;font-size:10px;padding:7px 10px;}}
-#s-welcome .w-body{margin-top:30px}
-#s-welcome .w-lead{margin:18px 0 0!important;font-size:19px;line-height:1.4}
-.w2-pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:26px}
-.w2-p{display:flex;flex-direction:column;gap:6px;padding:14px 12px;border-radius:18px;background:rgba(157,184,245,.07);border:1px solid rgba(157,184,245,.16)}
-.w2-ic{width:40px;height:40px;border-radius:12px;background:rgba(110,155,255,.16);display:flex;align-items:center;justify-content:center;margin-bottom:4px}
-.w2-p b{font-size:12.5px;font-weight:600;letter-spacing:.12em;color:#F4F5F7}
-.w2-p span:last-child{font-size:12.5px;line-height:1.35;color:#A9B0BE;font-weight:300}
-.w2-how{margin-top:22px;padding:18px 18px 8px;border-radius:22px;background:rgba(20,24,34,.72);border:1px solid #232838}
-.w2-k{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#9DB8F5;font-weight:600}
-.w2-how ol{list-style:none;margin:12px 0 0;padding:0;position:relative}
-.w2-how ol:before{content:"";position:absolute;left:15px;top:16px;bottom:26px;width:2px;background:linear-gradient(#6E9BFF,rgba(110,155,255,.15))}
-.w2-how li{position:relative;display:flex;gap:14px;padding-bottom:16px}
-.w2-how li i{flex:none;width:32px;height:32px;border-radius:50%;background:#6E9BFF;color:#0D1733;font-style:normal;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 5px #141822}
-.w2-how li b{display:block;font-size:16px;font-weight:600;color:#F4F5F7;margin-top:5px}
-.w2-how li span{display:block;margin-top:2px;font-size:14px;line-height:1.4;color:#A9B0BE;font-weight:300}
-#s-welcome .cta{position:sticky;bottom:0;margin-top:22px;padding:14px 0 calc(10px + env(safe-area-inset-bottom));background:linear-gradient(to bottom,rgba(14,15,18,0),#0E0F12 30%);z-index:2}
+/* weeks */
+.wks{padding:96px 0;border-top:1px solid var(--line)}
+.wks .k,.coach .k{font-size:22px;letter-spacing:.1em}
+.wks>.w>.p{font-size:19px;max-width:640px}
+.blocks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:52px}
+.b{background:var(--ink2);border-radius:28px;overflow:hidden;display:flex;flex-direction:column}
+.b-img{aspect-ratio:16/11;background:#1C1F26 center 28%/cover no-repeat;position:relative}
+.b-img[style*="hero_lower"]{background-position:center 60%}
+.b-img[style*="hero_full"]{background-position:center 45%}
+.b-img:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,23,27,0) 40%,var(--ink2) 100%)}
+.b-in{padding:0 24px 24px;margin-top:-34px;position:relative;z-index:1}
+.b-k{font-size:15px;letter-spacing:.12em;font-weight:600;color:var(--blue2)}
+.b h3{font:700 32px/1 Urbanist,Outfit,sans-serif;letter-spacing:-.02em;margin:8px 0 4px}
+.b-sub{color:#C9CDD4;font-size:16.5px;margin:0 0 14px}
+.b-sub span{white-space:nowrap}
+.b-d{margin:8px 0 6px;font:600 18px/1.35 Urbanist,Outfit,sans-serif;color:var(--txt)}
+.b{display:flex;flex-direction:column}.b-in{flex:1;display:flex;flex-direction:column}
+.b-go{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);font:600 18px/1.3 Urbanist,Outfit,sans-serif;color:var(--blue2)}
+@supports (grid-template-rows:subgrid){@media (min-width:861px){.blocks{row-gap:0}.b{display:grid;grid-row:span 10;grid-template-rows:subgrid}.b-in{display:grid;grid-row:span 9;grid-template-rows:subgrid;align-content:start}}}
+.why{max-width:760px;margin:52px auto 0;text-align:center;font-size:20px;line-height:1.5;color:var(--mut)}.why b{font-weight:500;color:var(--txt)}
+.wk{padding:14px 0;border-top:1px solid var(--line)}
+.wk-t{display:flex;align-items:baseline;gap:10px}
+.wk-t span{font:600 16px Urbanist,Outfit,sans-serif;color:var(--mut);min-width:25px}
+.wk-t b{font:600 20px/1.3 Urbanist,Outfit,sans-serif}
+.wk p{margin:4px 0 0 35px;color:#B4BAC4;font-size:16.5px;line-height:1.45}
+.wk p em{font-style:normal;color:#C9CDD4}
 
-/* POLISH v2: centered hero, soft glass surfaces, glow accents */
-body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(520px 340px at 50% -80px,rgba(92,139,247,.20),transparent 70%),radial-gradient(300px 260px at 105% 30%,rgba(157,184,245,.08),transparent 70%)}
-.app{position:relative;z-index:1}
-#s-welcome .w-body{align-items:center;text-align:center}
-#s-welcome .w2-chip{align-self:center}
-#s-welcome .w-h span{display:block}
-#s-welcome .w-yb b{display:block;font-weight:600;color:#F4F5F7;font-size:26px;line-height:1.1}#s-welcome .w-yb span{display:block;font-weight:300;color:#B8CCFA;font-size:22px;line-height:1.25;margin-top:2px}
-#s-welcome .w-lead{max-width:330px;margin-left:auto!important;margin-right:auto!important}
-.w2-pillars{width:100%}
-#s-welcome .w2-p{align-items:flex-start;text-align:left}
-.w2-how{width:100%;text-align:left}
-.w2-how .w2-k{display:block;text-align:center}
-.w2-p{background:linear-gradient(180deg,rgba(157,184,245,.10),rgba(157,184,245,.03));box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
-.w2-how{background:linear-gradient(180deg,rgba(30,36,52,.78),rgba(18,21,30,.78));box-shadow:inset 0 1px 0 rgba(255,255,255,.04)}
-.btn{background:linear-gradient(180deg,#8DB0FF,#6E9BFF)!important;box-shadow:0 12px 28px rgba(110,155,255,.28),inset 0 1px 0 rgba(255,255,255,.35)!important;transition:transform .12s ease}
-.btn:active{transform:scale(.985)}
-.btn:disabled{background:#232733!important;box-shadow:none!important}
-.back{background:rgba(157,184,245,.08)!important;border:1px solid rgba(157,184,245,.14)!important;color:#DDE3EE}
-.bar span{height:5px!important;background:rgba(157,184,245,.12)!important}
-.bar span.f{background:linear-gradient(90deg,#9DB8F5,#6E9BFF)!important;box-shadow:0 0 10px rgba(110,155,255,.45)}
-.count{font-weight:500;color:#AEB6C6}
-.head h1{font-size:30px;letter-spacing:-.01em}
-.head h1:after{content:"";display:block;width:44px;height:3px;border-radius:2px;margin-top:14px;background:linear-gradient(90deg,#8DB0FF,rgba(141,176,255,.2))}
-.head p{font-weight:300;color:#A9B0BE}
-.opt,.grp,.card{background:linear-gradient(180deg,rgba(157,184,245,.07),rgba(157,184,245,.02))!important;border:1px solid rgba(157,184,245,.13)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.04)}
-.grp,.card{border:1px solid rgba(157,184,245,.10)!important}
-.opt{transition:border-color .15s,background .15s,box-shadow .15s}
-.opt small{color:#A0A8B8!important;font-weight:300}
-.opt.sel{background:linear-gradient(180deg,rgba(110,155,255,.22),rgba(110,155,255,.08))!important;border:1px solid #8DB0FF!important;box-shadow:0 10px 26px rgba(110,155,255,.16),0 0 0 4px rgba(110,155,255,.07)!important;padding:14px 16px!important}
-.opt .dot{border-color:rgba(157,184,245,.3)!important}
-.opt.sel .dot{border:0!important;background:#8DB0FF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230D1733' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/14px no-repeat!important}
-.chip{background:rgba(14,15,18,.55)!important;border:1px solid rgba(157,184,245,.12)!important}
-.chip.sel{background:linear-gradient(180deg,rgba(110,155,255,.26),rgba(110,155,255,.10))!important;border:1px solid #8DB0FF!important;box-shadow:0 8px 20px rgba(110,155,255,.18)}
-.day{background:rgba(157,184,245,.05)!important;border:1px solid rgba(157,184,245,.12)!important}
-.day.sel{background:linear-gradient(180deg,#9DB8F5,#6E9BFF)!important;border-color:transparent!important;box-shadow:0 8px 20px rgba(110,155,255,.25)}
-.sum{background:linear-gradient(180deg,rgba(110,155,255,.12),rgba(110,155,255,.04))!important;border:1px solid rgba(141,176,255,.25)!important}
-input[type=text],input[type=email],textarea{background:rgba(157,184,245,.05)!important;border:1px solid rgba(157,184,245,.16)!important}
-input:focus,textarea:focus{border-color:#8DB0FF!important;box-shadow:0 0 0 4px rgba(110,155,255,.12)}
-.big{box-shadow:0 0 0 10px rgba(110,155,255,.10),0 0 40px rgba(110,155,255,.35)}
+/* coach */
+.coach{padding:96px 0;border-top:1px solid var(--line)}
+.coach .w{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.coach-img{justify-self:end;width:min(100%,448px);aspect-ratio:4/5;border-radius:32px;background:#E3E2DC url('kim_coach.jpg') center 20%/cover no-repeat;max-height:560px}
+.sig{margin-top:22px;font:500 italic 24px Urbanist,Outfit,sans-serif;color:var(--blue2)}
 
-/* JOIN PHOTO (Dec 23): same photo and fade as the waitlist page */
-.w-photo{position:relative;margin:4px -22px 0;height:min(64vh,560px);overflow:hidden;background:#1a1c21;z-index:1}
-.w-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 4%}
-.w-photo:before{content:"";position:absolute;inset:0 0 auto 0;height:120px;background:linear-gradient(to bottom,#0E0F12,rgba(14,15,18,.6) 35%,rgba(14,15,18,0));z-index:1}
-.w-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(14,15,18,0) 62%,rgba(14,15,18,.5) 78%,rgba(14,15,18,.88) 90%,#0E0F12 98%),radial-gradient(120% 90% at 50% 35%,rgba(14,15,18,0) 55%,rgba(14,15,18,.55) 100%);z-index:1}
-#s-welcome .w-photo + .w-body{position:relative;z-index:2;margin-top:-56px}
-#s-welcome .w-chip-top{position:absolute;top:4px;left:50%;transform:translateX(-50%);z-index:3;background:rgba(14,15,18,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-@media (min-width:520px){.w-photo{margin:4px 0 0;-webkit-mask-image:linear-gradient(to right,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(to right,transparent,#000 14%,#000 86%,transparent)}}
+.ltr{margin-top:22px;max-width:60ch}
+.ltr p{margin:0 0 16px;color:#C9CDD4;font-size:17px;line-height:1.6;text-wrap:pretty}
+.ltr p:last-child{margin-bottom:0}
+.ltr b{color:var(--txt);font-weight:600}
+/* before and after */
+.ba{padding:96px 0;border-top:1px solid var(--line)}
+.ba-g{display:grid;grid-template-columns:1.156fr .793fr .793fr;gap:24px;margin-top:44px}
+.ba figure{margin:0}
+.ba figcaption{margin-top:16px;color:var(--mut);font-size:16px}
+.ba figcaption b{display:block;color:var(--txt);font:600 20px/1.3 Urbanist,Outfit,sans-serif}
+.ba-p{border-radius:28px;overflow:hidden;background:#181C26}
+.ba-i{position:relative}
+.ba .ba-p img{border-radius:0}
+.ba-d,.ba-s{display:grid;grid-template-columns:1fr 1fr;text-align:center}
+.ba-d{position:absolute;left:0;right:0;bottom:9.5%}
+.ba-d span{justify-self:center;padding:5px 11px;border-radius:99px;background:rgba(14,15,18,.78);color:#fff;font-size:13px;font-weight:500;line-height:1.2;white-space:nowrap}
+.ba-s{padding:18px 0 20px}
+.ba-s div+div{border-left:1px solid rgba(157,184,245,.2)}
+.ba-s small{display:block;font-size:14px;color:var(--blue2)}
+.ba-s b{display:block;margin-top:2px;font:700 30px/1.15 Urbanist,Outfit,sans-serif;letter-spacing:-.01em;color:var(--txt)}
+.ba-s span{display:block;margin-top:3px;font-size:15px;color:#D5DAE3}
+@media(min-width:900px){.ba-d span{font-size:15px;padding:7px 14px}.ba-s b{font-size:38px}.ba-s span{font-size:17px}}
+.ba img{display:block;width:100%;height:auto;border-radius:28px;background:#1C1F26}
 
-/* INSIDE TRAIN carousel (Dec 23) */
-#s-welcome .w3-car{width:100%;margin-top:26px;text-align:center}
-.w3-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin:12px -22px 0;padding:0 calc(50% + 22px - 140px);scrollbar-width:none}
-.w3-track::-webkit-scrollbar{display:none}
-.w3-s{flex:0 0 280px;margin:0;scroll-snap-align:center;text-align:center}
-.w3-s img{display:block;width:100%;height:auto;-webkit-mask-image:radial-gradient(75% 60% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(75% 60% at 50% 50%,#000 62%,transparent 100%)}
-.w3-s figcaption{display:flex;flex-direction:column;gap:3px;margin-top:6px;padding:0 4px}
-.w3-s b{font-size:15px;font-weight:600;color:#F4F5F7}.w3-s span{font-size:13.5px;line-height:1.4;color:#9EA4AF}
-.w3-dots{display:flex;justify-content:center;gap:6px;margin-top:14px}.w3-dots i{width:6px;height:6px;border-radius:3px;background:#363B47;transition:all .2s}.w3-dots i.on{width:18px;background:#8DB0FF}
+/* price */
+.price{padding:96px 0;border-top:1px solid var(--line)}
+.amt{font:800 76px/1 Urbanist,Outfit,sans-serif;letter-spacing:-.035em}
+.amt small{font:500 18px Outfit,sans-serif;letter-spacing:0;margin-left:4px}
+.price .k{font-size:22px;letter-spacing:.1em}.mb ul{list-style:none;margin:0;padding:0}.mb .amt{margin:0}.mb .amt small{color:inherit;opacity:.8}.mb li{display:flex;gap:12px;font-size:17px;line-height:1.4}.mb li:before{content:"";flex:0 0 20px;height:24px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l5 5L19 7' fill='none' stroke='%238DB5FF' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}.mb .meta{display:flex;flex-wrap:wrap}@media(max-width:700px){.mb li{font-size:16px;gap:9px}}.mb{position:relative;margin-top:44px;border-radius:32px;overflow:hidden;padding:48px 44px;text-align:left;background:radial-gradient(90% 120% at 100% 0,rgba(76,141,255,.5),rgba(76,141,255,.1) 55%,rgba(76,141,255,0) 100%),#0F1219;box-shadow:inset 0 0 0 1px rgba(141,181,255,.22)}
+.mb .tp{display:flex;align-items:flex-end;justify-content:space-between;gap:28px}.mb .amt{font-size:112px}
+.mb .meta{gap:8px;margin-top:22px}.mb .meta span{padding:8px 14px;border-radius:99px;background:rgba(141,181,255,.14);font-size:15px;color:#E3E9F5}
+.mb ul{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px;margin-top:34px;padding-top:34px;border-top:1px solid rgba(141,181,255,.2)}
+.mb .btn{box-shadow:0 10px 40px rgba(76,141,255,.45)}
+@media(max-width:700px){.mb{padding:32px 24px}.mb .amt{font-size:min(88px,22.5vw)}.mb .tp{display:block}.mb ul{grid-template-columns:1fr;gap:15px;margin-top:26px;padding-top:26px}.mb .btn{width:100%;margin-top:28px}.mb .d1{display:none}}@media(min-width:701px){.mb .d2{display:none}}
+.center{text-align:center}
+.center .p{margin-left:auto;margin-right:auto}
 
-/* PILLARS v3 (Dec 23): airy stack */
-#s-welcome .pB{width:100%;margin-top:34px;display:flex;flex-direction:column;gap:30px;text-align:center}#s-welcome .pB b{display:block;font-size:22px;letter-spacing:.42em;padding-left:.42em;font-weight:300;color:#EEF2FF}#s-welcome .pB .pn{color:#9DB8F5;margin-right:.55em;letter-spacing:0}#s-welcome .pB i{display:block;width:28px;height:1px;margin:12px auto;background:linear-gradient(90deg,#9DB8F5,#6E9BFF)}#s-welcome .pB p{margin:0 auto;max-width:290px;font-size:15px;line-height:1.5;color:#A9AEB8;font-weight:300}
-#s-welcome .w3-car{margin-top:56px}#s-welcome .w3-h b{display:block;font-size:22px;letter-spacing:.42em;padding-left:.42em;font-weight:300;color:#EEF2FF}#s-welcome .w3-h i{display:block;width:28px;height:1px;margin:12px auto 4px;background:linear-gradient(90deg,#9DB8F5,#6E9BFF)}
-#s-welcome .w2-how{margin-top:48px;padding:26px 22px 14px}#s-welcome .w2-how .w3-h{text-align:center;margin-bottom:10px}#s-welcome .w2-how li{gap:16px;padding-bottom:22px}#s-welcome .w2-how li i{width:38px;height:38px;font-size:17px}#s-welcome .w2-how ol:before{left:18px}#s-welcome .w2-how li b{font-size:18.5px;margin-top:6px}#s-welcome .w2-how li span{font-size:15.5px;margin-top:4px}
-/* PILLARS v4 (Dec 23): photos bleed through behind each pillar */
-#s-welcome .pB{width:auto;align-self:stretch;margin:18px -22px 0;gap:0}
-#s-welcome .pB .r{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;min-height:400px;padding:0 22px 40px}
-#s-welcome .pB .r+.r{margin-top:-36px}
-#s-welcome .pB .r img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 62%,transparent 98%);mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 62%,transparent 98%)}
-#s-welcome .pB .r:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to bottom,rgba(14,15,18,.12) 0,rgba(14,15,18,.18) 38%,rgba(14,15,18,.74) 64%,rgba(14,15,18,.86) 100%)}
-#s-welcome .pB .r1{min-height:460px}
-#s-welcome .pB .r1 img{object-position:50% 34%}
-#s-welcome .pB .r2 img{height:80%;object-position:46% 60%;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 74%,transparent 99%);mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 74%,transparent 99%)}
-#s-welcome .pB .r3 img{height:76%;object-position:12% 50%}
-#s-welcome .pB .r3{min-height:420px}
-#s-welcome .pB b{font-weight:400;color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.6)}
-#s-welcome .w-photo{background:none;-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent 99%);mask-image:linear-gradient(to bottom,#000 70%,transparent 99%)}
-#s-welcome .pB p{text-wrap:balance;color:#DDE1E8;font-weight:400;text-shadow:0 1px 10px rgba(0,0,0,.7)}
-@media (min-width:520px){#s-welcome .w-photo{-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent 99%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 70%,transparent 99%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent);mask-composite:intersect}#s-welcome .pB .r img{-webkit-mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 62%,transparent 98%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 62%,transparent 98%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent);mask-composite:intersect}#s-welcome .pB .r:after{background:radial-gradient(60% 45% at 50% 84%,rgba(14,15,18,.72),rgba(14,15,18,0))}}
-.w3-s span{text-wrap:balance}
-/* brighter food photo */
-#s-welcome .pB .r2:after{background:linear-gradient(to bottom,rgba(14,15,18,0) 0,rgba(14,15,18,0) 50%,rgba(14,15,18,.62) 70%,rgba(14,15,18,.86) 100%)}
-@media (min-width:520px){#s-welcome .pB .r2 img{-webkit-mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 74%,transparent 99%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 24%,#000 74%,transparent 99%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent)}#s-welcome .pB .r2:after{background:linear-gradient(to bottom,rgba(14,15,18,0) 0,rgba(14,15,18,0) 50%,rgba(14,15,18,.62) 70%,rgba(14,15,18,.86) 100%)}}
-/* TOP v5 (Dec 23): matches the first carousel slide. THE TRAIN PLATFORM alone up top, no bubble, title right below the knees */
-#s-welcome .w-top{padding-top:14px}
-#s-welcome .w-mark{font-size:clamp(14px,4.3vw,17px);letter-spacing:.22em;padding-left:.22em;color:#F4F5F7;white-space:nowrap}
-#s-welcome .w-rule{width:22px}
-#s-welcome .w-photo{height:auto;aspect-ratio:10/13;margin-top:10px;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 17%,#000 74%,rgba(0,0,0,.75) 84%,rgba(0,0,0,.25) 92%,transparent 99%);mask-image:linear-gradient(to bottom,transparent 0,#000 17%,#000 74%,rgba(0,0,0,.75) 84%,rgba(0,0,0,.25) 92%,transparent 99%)}
-#s-welcome .w-photo:before,#s-welcome .w-photo:after{display:none}
-#s-welcome .w-photo img{object-position:50% 0}
-#s-welcome .w-photo + .w-body{margin-top:-24%}
-#s-welcome .w-by{margin-top:26px;font-size:16px;font-weight:400;color:#DDE3EE}
-@media (min-width:520px){#s-welcome .w-photo{-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 17%,#000 74%,rgba(0,0,0,.75) 84%,rgba(0,0,0,.25) 92%,transparent 99%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(to bottom,transparent 0,#000 17%,#000 74%,rgba(0,0,0,.75) 84%,rgba(0,0,0,.25) 92%,transparent 99%),linear-gradient(to right,transparent,#000 14%,#000 86%,transparent)}}
-/* 2a HERO (Dec 23): matches the "Launch date: night" post */
-.bp{position:relative;margin:-22px -22px 0;min-height:min(150vw,720px);overflow:hidden;background:#151519;font-family:Urbanist,Outfit,system-ui,sans-serif}
-.bp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.15);transform-origin:60% 38%}
-.bp:before{content:"";position:absolute;inset:0;background:rgba(21,21,25,.70);z-index:1}
-.bp:after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(to bottom,rgba(14,15,18,0),#0E0F12);z-index:1}
-.bp-in{position:relative;z-index:2;min-height:inherit;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;padding:44px 20px 64px;gap:28px}
-.bp-top{display:flex;flex-direction:column;align-items:center;gap:8px}
-.bp-mark{font-size:30px;font-weight:900;letter-spacing:.34em;padding-left:.34em;line-height:1;color:#F4F5F7}
-.bp-sub{font-size:10.5px;font-weight:600;letter-spacing:.24em;padding-left:.24em;color:#F4F5F7}
-.bp-mid{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:auto;margin-bottom:120px}
-.bp-lab{font-size:15px;font-weight:600;letter-spacing:.38em;padding-left:.38em;color:#F4F5F7}
-.bp-date{font-size:clamp(52px,18vw,76px);font-weight:900;letter-spacing:-.03em;line-height:.9;color:#5C8BF7}
-.bp-bar{display:block;width:44px;height:3px;background:#5C8BF7;margin-top:6px}
-.bp-spots{font-size:13px;font-weight:600;letter-spacing:.26em;padding-left:.26em;color:#F4F5F7}
-.bp-by{font-size:12px;letter-spacing:.12em;color:#C9CDD4}
-.bp + .hero{margin-top:22px}
-@media (min-width:520px){.bp{margin:-22px 0 0;border-radius:0 0 22px 22px}}
-/* HERO v2 (Dec 24): back stays clear. Title above the head, date below the back, light overlay */
-.bp{min-height:min(168vw,760px);background:linear-gradient(to bottom,#34383b,#565b5b 22%,#2a2d30 70%,#0E0F12 97%)}
-.bp img{top:calc(91px - 5.6%);bottom:auto;height:107%;object-position:50% 0;transform:none;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 6%,#000 66%,transparent 86%);mask-image:linear-gradient(to bottom,transparent 0,#000 6%,#000 66%,transparent 86%)}
-.bp:before{background:linear-gradient(to bottom,rgba(16,17,21,.60) 0,rgba(16,17,21,.34) 13%,rgba(16,17,21,.03) 24%,rgba(16,17,21,.03) 53%,rgba(16,17,21,.62) 68%,rgba(16,17,21,.88) 84%,#0E0F12 100%)}
-.bp-in{padding:26px 20px 26px;gap:16px}
-.bp-mid{gap:11px;margin-bottom:0}
-.bp-date{font-size:clamp(50px,17vw,74px);color:#7FA6FF}
-.bp-bar{margin-top:3px}
-@media (min-width:520px){.bp{min-height:760px}}
-.bp-split{display:flex;align-items:center;justify-content:center;gap:clamp(14px,5vw,22px);margin:4px 0 6px}
-.bp-split b{font-size:clamp(50px,16.4vw,72px);font-weight:700;line-height:.9;letter-spacing:-.01em;color:#fff}
-.bp-split i{width:1.5px;height:clamp(42px,13.6vw,60px);background:linear-gradient(to bottom,transparent,#8DB0FF 25%,#8DB0FF 75%,transparent)}
-.bp-st{font-size:12.5px;font-weight:600;letter-spacing:.38em;padding-left:.38em;line-height:1;color:#9DBBFF;margin-top:-2px}
-/* BLUEPRINT page (Dec 26) */
-.bpx{margin-top:26px;text-align:center}
-.bpx h2{margin:0;font-size:27px;line-height:1.15;font-weight:600}
-.bpx h2 em{display:block;font-style:normal;font-weight:300;color:#B8CCFA;font-size:21px;margin-top:6px}
-.bpx .rule{width:44px;height:2px;border-radius:2px;background:linear-gradient(90deg,#9DB8F5,#6E9BFF);margin:22px auto 0}
-.bpx p{margin:18px auto 0;max-width:350px;color:#C9CDD4;font-size:16.5px;line-height:1.5;font-weight:300;text-wrap:pretty}
-.bpx p b{color:#EEF2FF;font-weight:600}
-.bpw{margin-top:26px;border-radius:20px;padding:18px;background:linear-gradient(180deg,rgba(157,184,245,.08),rgba(157,184,245,.02));border:1px solid rgba(157,184,245,.14);display:flex;flex-direction:column;gap:13px;text-align:left}
-.bpw .k{font-size:12px;letter-spacing:.2em;color:#9DB8F5;font-weight:600;text-align:center}
-.bpw .pt{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.45;color:#DDE1E7}
-.bpw .pt i{flex:0 0 26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:12.5px;font-weight:600;color:#B8CCFA;background:rgba(157,184,245,.12);border:1px solid rgba(157,184,245,.22)}
-.bpw .pt b{color:#F4F5F7;font-weight:600}
-.bpw .price{margin-top:4px;padding-top:13px;border-top:1px solid rgba(157,184,245,.14);text-align:center;font-size:14.5px;color:#A9B0BE}
-.bpw .price b{color:#F4F5F7;font-size:20px;font-weight:600;margin-right:4px}
-.bpm{margin:16px auto 0;max-width:340px;text-align:center;font-size:14px;line-height:1.45;color:#A3A8B2}
-.chip{position:relative}
-.chip .rec{position:absolute;left:50%;top:-9px;transform:translateX(-50%);white-space:nowrap;font-size:9.5px;letter-spacing:.08em;font-weight:700;color:#0D1733;background:#8DB5FF;border-radius:999px;padding:3px 7px;line-height:1}
-.orec{display:inline-block;margin-left:8px;padding:3px 7px;border-radius:999px;background:#8DB5FF;color:#0D1733;font-style:normal;font-size:9.5px;font-weight:700;letter-spacing:.08em;vertical-align:2px}
-.eqbox{margin-top:16px;padding:16px;border-radius:18px;border:1px solid rgba(157,184,245,.14);background:rgba(14,15,18,.55)}
-.eqh{font-weight:600;font-size:15.5px;margin-bottom:12px}.eqh span{display:block;font-weight:400;font-size:13px;color:#A3A8B2;margin-top:2px}
-.eqtags{display:flex;flex-wrap:wrap;gap:8px}
-.eqt{height:40px;padding:0 14px;border-radius:999px;border:1px solid #2A2D34;background:#0E0F12;color:#DDE1E7;font:500 14px Outfit,system-ui,sans-serif;cursor:pointer}
-.eqt.on{background:rgba(92,139,247,.18);border-color:#7FA6FF;color:#fff}
-#eqother{margin-top:12px;width:100%;height:46px;border-radius:12px;border:1px solid #2A2D34;background:#0E0F12;color:#F4F5F7;padding:0 14px;font:16px Outfit,system-ui,sans-serif;box-sizing:border-box;outline:none}
-#eqother:focus{border-color:#7FA6FF}
-.recnote{font-size:13.5px;color:#8DB5FF;margin-top:8px}
-/* What's inside */
-.wyg{margin-top:44px;text-align:left}
-.wyg .k{font-size:12px;letter-spacing:.2em;color:#9DB8F5;font-weight:600;text-align:center}
-.wyg h3{margin:12px 0 0;font-size:29px;line-height:1.12;font-weight:600;color:#F4F5F7;text-align:center}
-.wyg .wl{margin:14px auto 0;max-width:340px;text-align:center;font-size:16px;line-height:1.5;font-weight:300;color:#C9CDD4;text-wrap:pretty}
-.wyg ol,.wyg ul{list-style:none;margin:0;padding:0}
-.wyg .wb{margin-top:26px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;align-items:end}
-.wyg .wb li{position:relative;overflow:hidden;border-radius:24px 24px 18px 18px;padding:0 5px 17px 11px;display:flex;flex-direction:column;justify-content:flex-end;height:var(--h);border:1px solid rgba(157,184,245,.2);background:radial-gradient(120% 70% at 50% 0,rgba(141,181,255,var(--g)),rgba(76,141,255,var(--m)) 55%,rgba(76,141,255,.05))}
-.wyg .wb li:before{content:"";position:absolute;left:14%;right:14%;top:0;height:1px;background:linear-gradient(90deg,transparent,#DCE7FF,transparent)}
-.wyg .wb small{font-size:13px;color:#B8CCFA}
-.wyg .wb b{margin-top:3px;font-size:17px;font-weight:600;color:#F4F5F7}
-.wyg .wb span{margin-top:4px;font-size:13.5px;line-height:1.35;font-weight:300;color:#D5DAE3}
-@media(max-width:350px){.wyg .wb li{padding-left:7px;padding-right:2px}.wyg .wb small{font-size:12px}.wyg .wb b{font-size:13.5px}}
-.wyg .wr{margin-top:14px}
-.wyg .wr li{display:flex;gap:16px;align-items:flex-start;padding:20px 0;border-bottom:1px solid rgba(157,184,245,.14)}
-.wyg .wr svg{flex:0 0 26px;width:26px;height:26px;color:#7FA9FF;margin-top:1px}
-.wyg .wr b{display:block;font-size:18px;line-height:1.25;font-weight:600;color:#F4F5F7}
-.wyg .wr span{display:block;margin-top:5px;font-size:15.5px;line-height:1.5;font-weight:300;color:#C9CDD4;text-wrap:pretty}
-.wyg .price{margin-top:24px;text-align:center;font-size:15px;color:#A9B0BE;text-wrap:balance}
-.wyg .price b{color:#F4F5F7;font-size:30px;font-weight:700;margin-right:6px}
-[hidden]{display:none!important}
+/* faq */
+.faq{padding:96px 0;border-top:1px solid var(--line)}
+.faq .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+details{border-top:1px solid var(--line);padding:20px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;font:600 18.5px Urbanist,Outfit,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:0 0 12px;height:12px;background:linear-gradient(var(--blue2),var(--blue2)) center/12px 1.5px no-repeat,linear-gradient(var(--blue2),var(--blue2)) center/1.5px 12px no-repeat;transition:transform .2s ease}
+details[open] summary:after{transform:rotate(45deg)}
+details p{margin:10px 0 0;color:var(--mut);font-size:16.5px;max-width:560px}
+
+/* end */
+.end{padding:120px 0 110px;border-top:1px solid var(--line);text-align:center}
+.end .h2{font-size:clamp(38px,6vw,64px)}
+.end .row{justify-content:center;margin-top:34px}
+.foot{padding:28px 0 40px;text-align:center;color:#6E727B;font-size:12.5px;letter-spacing:.14em}
+
+@media (max-width:860px){
+  .get{padding:64px 0}
+  .fx{grid-template-columns:minmax(0,1fr);gap:22px;margin-top:30px}
+  .fx li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;align-items:start}
+  .fx .th{aspect-ratio:1;border-radius:18px}
+  .th svg{height:104%}
+  .th.sf i,.th.bb i{left:0;width:100%;aspect-ratio:auto;transform:none}
+  .th.sf i{background-size:125% auto;background-position:15% 0}
+  .th.bb i{background-size:auto 100%;background-position:63% 0}
+  .fx h3{margin:0;font-size:18.5px}
+  .fx p{margin-top:4px;font-size:15.5px;line-height:1.45}
+  .coach .w,.faq .w{grid-template-columns:1fr;gap:36px}
+  .blocks{grid-template-columns:1fr}
+  .ba-g{grid-template-columns:1fr;gap:36px;margin-top:36px}
+  .nums{grid-template-columns:repeat(2,1fr)}
+  .stmt,.wks,.coach,.ba,.price,.faq{padding:72px 0}
+  .coach-img{justify-self:center;width:100%}
+}
+@media (max-width:480px){
+  .w{padding:0 20px}
+  .facts{font-size:14px}.facts span{padding:0 10px}
+  .hero .row .btn{flex:1 1 100%}
+}
+@media(max-width:389px){.hero .k{font-size:11.5px;letter-spacing:.12em}}
+@media(max-width:345px){.hero .k{font-size:11px;letter-spacing:.05em}}
+.hero .row{align-items:center}
+.more{gap:8px;padding:0 24px;white-space:nowrap}
+.hero .btn.o{background:rgba(14,15,18,.35);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}
+.more svg{color:var(--blue2)}
+#about{scroll-margin-top:60px}
+@media(max-width:560px){.hero .row .btn{flex:1 1 100%}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.more svg{animation:nudge 1.8s ease-in-out infinite}@keyframes nudge{50%{transform:translateY(5px)}}}
+.hero h1{margin-top:0}.hero h1+.k{margin-top:16px}
+@media(max-width:345px){.hero .row .btn{padding:0 12px;font-size:15px}}
+/* hero photo: keep Kim's back clear of the words */
+@media(min-width:521px) and (max-width:860px){.hero-ph{width:62%;background-position:60% 20%}.hero-txt{max-width:310px}.hero h1{font-size:clamp(46px,7.4vw,60px)}.hero .row .btn{flex:0 0 auto;width:300px}.hero .k{letter-spacing:.08em;white-space:nowrap}}
+@media(max-width:520px){
+  .hero{min-height:max(640px,calc(100svh - 68px))}
+  .hero h1{font-size:min(15vw,84px)}
+  .hero-ph{width:100%;bottom:auto;height:auto;aspect-ratio:1400/1900;background-size:100% auto;background-position:50% 4%}
+  .hero-ph:after{background:linear-gradient(180deg,rgba(14,15,18,0) 48%,rgba(14,15,18,.62) 66%,#0E0F12 94%)}
+  .hero:after{display:none}
+  .hero .w{padding-bottom:28px}
+  .hero .p{margin-top:10px}.facts{margin:18px 0 22px}
+}
+.ba-n .ba-d{bottom:4.5%}@media(min-width:861px){.ba-n .ba-d span{font-size:clamp(11.5px,1.25vw,15px);padding:5px clamp(7px,.9vw,12px)}}
+.end{padding:80px 0 76px}.end .k{font-size:22px;letter-spacing:.1em}.end .row{margin-top:26px}
+@media(max-width:480px){.end .k{font-size:18px}}
 </style>
 </head>
 <body>
-<main class="app">
 
-<!-- Welcome -->
-<section class="screen on hero" id="s-welcome">
-  <div class="bp">
-    <img src="waitlist_blueprint.jpg" alt="Kim Valles holding a loaded barbell, seen from behind" width="1080" height="1619">
-    <div class="bp-in">
-      <div class="bp-top"><div class="bp-mark">TRAIN</div><div class="bp-sub">STRENGTH TRAINING FITNESS PLATFORM</div></div>
-      <div class="bp-mid">
-        <div class="bp-lab">THE BLUEPRINT</div>
-        <div class="bp-st">STARTS</div>
-        <div class="bp-split" role="text" aria-label="January 11, 2027"><b>01</b><i></i><b>11</b><i></i><b>27</b></div>
-        <div class="bp-spots">25 SPOTS · WOMEN ONLY</div>
+<header class="nav"><div class="w"><a class="logo" href="#top">TRAIN FITNESS PLATFORM<small>KIM VALLES COACHING, LLC</small></a><a class="btn" href="https://train.kimvallescoaching.com/apply">Apply</a></div></header>
+
+<section class="hero" id="top"><div class="hero-ph" role="img" aria-label="Kim Valles standing between two barbell plates"></div><div class="w">
+  <div class="hero-txt">
+    <h1>The <i>Blueprint</i></h1>
+    <div class="k">12-week strength program · for women</div>
+    <p class="p">Learn how to TRAIN with confidence</p>
+    <div class="facts"><span>Starts Jan 11</span><span>12 weeks</span><span>$150/mo</span></div>
+    <div class="row"><a class="btn" href="https://train.kimvallescoaching.com/apply">Apply to The Blueprint</a><a class="btn o more" href="#about">Learn more about The Blueprint<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  </div>
+</div></section>
+
+<section class="coach" id="about"><div class="w">
+  <div>
+    <div class="k">Your coach</div>
+    <h2 class="h2">Hi, I'm Kim</h2>
+    <div class="ltr">
+      <p>What started as a dream of building my own strength training platform has finally become a reality. With a background in both tech and fitness coaching, I've poured so much of myself into building this platform from the ground up, and having women interested in being a part of it genuinely makes me and little Kimmy so happy.</p>
+      <p>Strength training has become such an important part of my life, and not just for the physical benefits. It has supported my mental health, sharpened my mind, and given me confidence, discipline and a very aligned connection with my own body.</p>
+      <p>One of my biggest goals in 2027 is to get as many women strength training as possible. Through this platform, I want to share my knowledge, create a supportive community of women and teach the foundations of strength training so that it can become a lifelong practice.</p>
+      <p>We have one body to carry us through this lifetime, and I believe investing in our health is one of the most valuable long-term investments we can make.</p>
+      <p>That starts here.</p>
+      <p><b>Let's TRAIN.</b> 💙</p>
+    </div>
+    <div class="sig">Kim Valles</div>
+  </div>
+  <div class="coach-img" role="img" aria-label="Kim Valles smiling with arms crossed"></div>
+</div></section>
+
+<section class="get"><div class="w">
+  <h2 class="h2">Within <i>The Blueprint</i></h2>
+  <ul class="fx">
+    <li><div class="th bb" role="img" aria-label="Kim Valles from behind, setting up a barbell deadlift"><i></i></div><div><h3>TRAIN with a plan</h3><p>Every exercise, set and rep laid out for you, with form cues, video demos on most exercises, and options for the gym or home.</p></div></li>
+    <li><div class="th" role="img" aria-label="A recipe from Kim’s kitchen in TRAIN"><i style="background-image:url('app_8_nutrition.jpg');background-size:178.2% auto;background-position:50.3% 51.6%"></i></div><div><h3>Eat to fuel and feel strong</h3><p>Recipes from my kitchen with the macro count, plus a simple guide to what protein, carbs and fats do in the body and how they fuel your training.</p></div></li>
+    <li><div class="th" role="img" aria-label="Kim stretching on the Recover page in TRAIN" style="--l:20%"><i style="background-image:url('app_7_recover.jpg');background-size:171.2% auto;background-position:49.1% 24.7%"></i></div><div><h3>Recover well, TRAIN better</h3><p>Guided stretches and rest-day recommendations to help your body recover between workouts.</p></div></li>
+    <li><div class="th" role="img" aria-label="TRAIN calendar with workouts planned each week" style="--l:0%"><svg viewBox="0 0 320 200" aria-hidden="true"><defs><radialGradient id="cg" cx="1" cy="0" r="1.25"><stop offset="0" stop-color="#4C8DFF" stop-opacity=".5"/><stop offset=".55" stop-color="#4C8DFF" stop-opacity=".1"/><stop offset="1" stop-color="#4C8DFF" stop-opacity="0"/></radialGradient><linearGradient id="cd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A9C4FF"/><stop offset="1" stop-color="#4C8DFF"/></linearGradient><filter id="cb" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5"/></filter></defs><rect width="320" height="200" fill="#0F1219"/><rect width="320" height="200" fill="url(#cg)"/><text x="16" y="27" class="c1">Foundation</text><text x="304" y="27" text-anchor="end" class="c2">Weeks 1–4</text><text x="62.4" y="47" text-anchor="middle" class="c3">M</text><text x="99.6" y="47" text-anchor="middle" class="c3">T</text><text x="136.8" y="47" text-anchor="middle" class="c3">W</text><text x="174.0" y="47" text-anchor="middle" class="c3">T</text><text x="211.2" y="47" text-anchor="middle" class="c3">F</text><text x="248.4" y="47" text-anchor="middle" class="c3">S</text><text x="285.6" y="47" text-anchor="middle" class="c3">S</text><rect x="46.0" y="55.0" width="32.8" height="29" rx="9" fill="#4C8DFF" opacity=".6" filter="url(#cb)"/><rect x="120.4" y="55.0" width="32.8" height="29" rx="9" fill="#4C8DFF" opacity=".6" filter="url(#cb)"/><rect x="194.8" y="55.0" width="32.8" height="29" rx="9" fill="#4C8DFF" opacity=".6" filter="url(#cb)"/><rect x="46.0" y="89.5" width="32.8" height="29" rx="9" fill="#4C8DFF" opacity=".6" filter="url(#cb)"/><rect x="120.4" y="89.5" width="32.8" height="29" rx="9" fill="#4C8DFF" opacity=".6" filter="url(#cb)"/><rect x="194.8" y="89.5" width="32.8" height="29" rx="9" fill="#4C8DFF" opacity=".6" filter="url(#cb)"/><rect x="46.0" y="124.0" width="32.8" height="29" rx="9" fill="#4C8DFF" opacity=".6" filter="url(#cb)"/><text x="16" y="74.0" class="c4">W1</text><rect x="46.0" y="55.0" width="32.8" height="29" rx="9" fill="url(#cd)"/><path d="M57.0 70.0l4 4 7.4-8" fill="none" stroke="#0E1530" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="83.2" y="55.0" width="32.8" height="29" rx="9" fill="#fff" fill-opacity=".045"/><rect x="120.4" y="55.0" width="32.8" height="29" rx="9" fill="url(#cd)"/><path d="M131.4 70.0l4 4 7.4-8" fill="none" stroke="#0E1530" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="157.6" y="55.0" width="32.8" height="29" rx="9" fill="#fff" fill-opacity=".045"/><rect x="194.8" y="55.0" width="32.8" height="29" rx="9" fill="url(#cd)"/><path d="M205.8 70.0l4 4 7.4-8" fill="none" stroke="#0E1530" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="232.0" y="55.0" width="32.8" height="29" rx="9" fill="#fff" fill-opacity=".045"/><rect x="269.2" y="55.0" width="32.8" height="29" rx="9" fill="#fff" fill-opacity=".045"/><text x="16" y="108.5" class="c4">W2</text><rect x="46.0" y="89.5" width="32.8" height="29" rx="9" fill="url(#cd)"/><path d="M57.0 104.5l4 4 7.4-8" fill="none" stroke="#0E1530" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="83.2" y="89.5" width="32.8" height="29" rx="9" fill="#fff" fill-opacity=".045"/><rect x="120.4" y="89.5" width="32.8" height="29" rx="9" fill="url(#cd)"/><path d="M131.4 104.5l4 4 7.4-8" fill="none" stroke="#0E1530" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="157.6" y="89.5" width="32.8" height="29" rx="9" fill="#fff" fill-opacity=".045"/><rect x="194.8" y="89.5" width="32.8" height="29" rx="9" fill="url(#cd)"/><path d="M205.8 104.5l4 4 7.4-8" fill="none" stroke="#0E1530" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="232.0" y="89.5" width="32.8" height="29" rx="9" fill="#fff" fill-opacity=".045"/><rect x="269.2" y="89.5" width="32.8" height="29" rx="9" fill="#fff" fill-opacity=".045"/><text x="16" y="143.0" class="c4">W3</text><rect x="46.0" y="124.0" width="32.8" height="29" rx="9" fill="url(#cd)"/><path d="M57.0 139.0l4 4 7.4-8" fill="none" stroke="#0E1530" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="83.2" y="124.0" width="32.8" height="29" rx="9" fill="#fff" fill-opacity=".045"/><rect x="120.4" y="124.0" width="32.8" height="29" rx="9" fill="#4C8DFF" fill-opacity="0.3" stroke="#fff" stroke-opacity="1" stroke-width="2"/><rect x="157.6" y="124.0" width="32.8" height="29" rx="9" fill="#fff" fill-opacity=".045"/><rect x="194.8" y="124.0" width="32.8" height="29" rx="9" fill="#4C8DFF" fill-opacity="0.13" stroke="#8DB1FF" stroke-opacity="0.55" stroke-width="1.2"/><rect x="232.0" y="124.0" width="32.8" height="29" rx="9" fill="#fff" fill-opacity=".045"/><rect x="269.2" y="124.0" width="32.8" height="29" rx="9" fill="#fff" fill-opacity=".045"/><text x="16" y="177.5" class="c4">W4</text><rect x="46.0" y="158.5" width="32.8" height="29" rx="9" fill="#4C8DFF" fill-opacity="0.13" stroke="#8DB1FF" stroke-opacity="0.55" stroke-width="1.2"/><rect x="83.2" y="158.5" width="32.8" height="29" rx="9" fill="#fff" fill-opacity=".045"/><rect x="120.4" y="158.5" width="32.8" height="29" rx="9" fill="#4C8DFF" fill-opacity="0.13" stroke="#8DB1FF" stroke-opacity="0.55" stroke-width="1.2"/><rect x="157.6" y="158.5" width="32.8" height="29" rx="9" fill="#fff" fill-opacity=".045"/><rect x="194.8" y="158.5" width="32.8" height="29" rx="9" fill="#4C8DFF" fill-opacity="0.13" stroke="#8DB1FF" stroke-opacity="0.55" stroke-width="1.2"/><rect x="232.0" y="158.5" width="32.8" height="29" rx="9" fill="#fff" fill-opacity=".045"/><rect x="269.2" y="158.5" width="32.8" height="29" rx="9" fill="#fff" fill-opacity=".045"/></svg></div><div><h3>Build a routine that sticks</h3><p>Every workout is on your calendar for all 12 weeks, so you always know what’s next. You can also track daily habits like water, protein, steps and sleep.</p></div></li>
+    <li><div class="th sf" role="img" aria-label="Kim Valles smiling at a phone held at arm’s length"><i></i></div><div><h3>Learn the why, together</h3><p>A community meeting with me each week, Tuesday or Thursday evening, with a new topic and time for your questions.</p></div></li>
+    <li><div class="th" role="img" aria-label="Example chart in TRAIN of weight lifted going up each week" style="--l:100%"><i style="background-image:url('app_4_blocks.jpg');background-size:178.2% auto;background-position:50.3% 46.4%"></i></div><div><h3>Watch yourself get stronger</h3><p>Log your weights, see last week’s numbers next to today’s, and celebrate every personal record.</p></div></li>
+  </ul>
+</div></section>
+
+<section class="wks" id="weeks"><div class="w">
+  <div class="k">The 12 weeks</div>
+  <h2 class="h2">What we'll cover</h2>
+  <p class="p">The same main lifts all 12 weeks, so you can watch yourself get stronger. Each week has its own focus and community meeting topic.</p>
+  <div class="blocks">
+    <div class="b">
+      <div class="b-img" style="background-image:url('hero_lower.jpg')"></div>
+      <div class="b-in"><div class="b-k">PHASE 01 · WEEKS 1–4</div><h3>Foundation</h3><p class="b-d">Learn the movements. Understand the body.</p><p class="b-sub"><span>10–12 reps</span> · Technique &amp; consistency</p>
+        <div class="wk"><div class="wk-t"><span>01</span><b>The Foundations of Strength Training</b></div><p><em>Meeting:</em> Why we strength train, muscle growth, longevity, fundamental movement patterns, proper form, breathing and bracing.</p></div>
+        <div class="wk"><div class="wk-t"><span>02</span><b>Learning How to TRAIN</b></div><p><em>Meeting:</em> Sets, reps, rest periods, weight selection, RPE, reps in reserve, and understanding the difference between muscular fatigue and pain.</p></div>
+        <div class="wk"><div class="wk-t"><span>03</span><b>Fuel for Growth</b></div><p><em>Meeting:</em> Protein, carbohydrates, fats, hydration, energy balance and the importance of eating enough to support muscle growth.</p></div>
+        <div class="wk"><div class="wk-t"><span>04</span><b>The Science of Recovery</b></div><p><em>Meeting:</em> Sleep, rest days, muscle repair, soreness, stress management and recognizing signs of under-recovery.</p></div>
+        <div class="b-go">Learn how to TRAIN.</div>
       </div>
-      <div class="bp-by">Kim Valles Coaching, LLC</div>
     </div>
-  </div>
-  <div class="w-body">
-    <div class="bpx">
-      <h2>Learn the blueprint of<br><span style="white-space:nowrap">strength training.</span><em>12 weeks from foundation to confidence.</em></h2>
-      <div class="rule"></div>
-      <p><b>The Blueprint</b> is a 12-week strength training group for <b>25 women</b>. Three months to learn the lifts, build sustainable habits and break old patterns, together. We start <b>January&nbsp;11</b>.</p>
-    </div>
-    <div class="wyg">
-      <div class="k">INSIDE THE BLUEPRINT</div>
-      <h3>Walk in with a plan.<br>Walk out stronger.</h3>
-      <p class="wl">Three blocks that build on each other, with the same main lifts throughout, so you get really good at them.</p>
-      <ol class="wb">
-        <li style="--h:150px;--g:.2;--m:.07"><small>Weeks 1–4</small><b>Foundation</b><span>Learn the movements</span></li>
-        <li style="--h:192px;--g:.48;--m:.17"><small>Weeks 5–8</small><b>Strength</b><span>Start adding weight</span></li>
-        <li style="--h:234px;--g:.95;--m:.33"><small>Weeks 9–12</small><b>Confidence</b><span>Lift your strongest</span></li>
-      </ol>
-      <ul class="wr">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3.5" width="16" height="17" rx="3"/><path d="M8 9l1.4 1.4L12 8M14.5 9.2H17M8 15l1.4 1.4L12 14M14.5 15.2H17"/></svg><div><b>Know exactly what to do</b><span>Every workout is laid out for you: which exercises, how many sets and reps, and how hard to push. You get step-by-step form cues, with video demos on most exercises.</span></div></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5v5M6.5 7v10M17.5 7v10M21 9.5v5M6.5 12h11"/></svg><div><b>Options for every level</b><span>Each movement has Kim’s pick, plus alternatives for your level and equipment. Train at a gym or use the home version.</span></div></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16M7.5 15l4-4.5 3 2.5L20 7M15.8 7H20v4.2"/></svg><div><b>See yourself get stronger</b><span>Log your weights and TRAIN remembers last week’s numbers for you. You’ll see every personal record, earn milestone badges and retest in week 12.</span></div></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5h16v11H9.5L5.5 20v-3.5H4z"/><path d="M8.5 9.5h7M8.5 12.7h4.5"/></svg><div><b>Learn the why, together</b><span>Join Kim and the group for a community meeting each week, Tuesday or Thursday evening. Topics include progressing your lifts, fueling your workouts and training with your cycle.</span></div></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5S4 15.8 4 9.9A4.2 4.2 0 0 1 12 8a4.2 4.2 0 0 1 8 1.9c0 5.9-8 10.6-8 10.6z"/></svg><div><b>Eat well and recover well</b><span>Recipes from Kim’s kitchen, a simple guide to macros, guided stretch routines, rest-day plans and one small habit to focus on each week.</span></div></li>
-      </ul>
-      <div class="price"><b>$150</b>a month · cancel anytime</div>
-    </div>
-    <p class="bpm">The Blueprint is for women only. Men are welcome in TRAIN Strength anytime: <a href="/join?src=blueprint">apply here</a>.</p>
-    <div class="w3-car">
-      <div class="w3-h"><b>INSIDE TRAIN</b><i></i></div>
-      <div class="w3-track" id="w3track">
-        <figure class="w3-s"><img src="app_3_today.jpg" alt="TRAIN app: Your week, planned" width="560" height="875" loading="lazy"><figcaption><b>Your week, planned</b><span>Pick your days and TRAIN lays out your week.</span></figcaption></figure>
-        <figure class="w3-s"><img src="app_1_workout.jpg" alt="TRAIN app: Every workout, guided" width="560" height="875" loading="lazy"><figcaption><b>Every workout, guided</b><span>Your whole workout at a glance, with video demos.</span></figcaption></figure>
-        <figure class="w3-s"><img src="app_6_formdemos.jpg" alt="TRAIN: Form demos on every movement" width="560" height="875" loading="lazy"><figcaption><b>Form demos on every movement</b><span>Easier, standard and harder versions.</span></figcaption></figure>
-        <figure class="w3-s"><img src="app_8_nutrition.jpg" alt="TRAIN: Recipes from my kitchen" width="560" height="875" loading="lazy"><figcaption><b>Recipes from my kitchen</b><span>Macros on every one. Tap for the full recipe.</span></figcaption></figure>
-        <figure class="w3-s"><img src="app_7_recover.jpg" alt="TRAIN: Recover well, TRAIN better" width="560" height="875" loading="lazy"><figcaption><b>Recover well, TRAIN better</b><span>Stretching videos with Kim and rest-day plans.</span></figcaption></figure>
-        <figure class="w3-s"><img src="app_4_blocks.jpg" alt="TRAIN app: Progress you can see" width="560" height="875" loading="lazy"><figcaption><b>Progress you can see</b><span>Each 4-week block builds, recovers, then peaks.</span></figcaption></figure>
-        <figure class="w3-s"><img src="app_5_checkin.jpg" alt="TRAIN app: TRAIN with awareness" width="560" height="875" loading="lazy"><figcaption><b>TRAIN with awareness</b><span>A quick check-in before every workout.</span></figcaption></figure>
+    <div class="b">
+      <div class="b-img" style="background-image:url('hero_upper.jpg')"></div>
+      <div class="b-in"><div class="b-k">PHASE 02 · WEEKS 5–8</div><h3>Strength</h3><p class="b-d">TRAIN with intention. Build muscle.</p><p class="b-sub"><span>8–12 reps</span> · Progressive overload &amp; hypertrophy</p>
+        <div class="wk"><div class="wk-t"><span>05</span><b>Progressive Overload</b></div><p><em>Meeting:</em> When to increase weight, when to increase reps, tracking performance and understanding the importance of repeating exercises.</p></div>
+        <div class="wk"><div class="wk-t"><span>06</span><b>The Mind–Muscle Connection</b></div><p><em>Meeting:</em> Understanding which muscles we’re targeting, movement control, tempo, range of motion and developing body awareness.</p></div>
+        <div class="wk"><div class="wk-t"><span>07</span><b>Training as a Woman</b></div><p><em>Meeting:</em> Menstrual cycle awareness, hormonal fluctuations, individual energy levels, performance variability and adapting training to how the body feels.</p></div>
+        <div class="wk"><div class="wk-t"><span>08</span><b>Fatigue Management &amp; Deloading</b></div><p><em>Meeting:</em> Accumulated fatigue, training plateaus, reducing training volume or intensity, and understanding when to push versus when to pull back.</p></div>
+        <div class="b-go">Learn how to progress.</div>
       </div>
-      <div class="w3-dots" id="w3dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     </div>
-    <div class="w2-how">
-      <div class="w3-h"><b>HOW IT WORKS</b><i></i></div>
-      <ol>
-        <li><i>1</i><div><b>Answer 7 quick questions</b><span>Your days, time, goal, meeting night and any injuries. About 2 minutes.</span></div></li>
-        <li><i>2</i><div><b>Book your free 1:1 call with Kim</b><span>Pick a time right after you apply: your goals, your experience and a first look at TRAIN.</span></div></li>
-        <li><i>3</i><div><b>Grab your spot</b><span>If it’s a good fit, Kim sends you your payment link personally ($150 a month, cancel anytime).</span></div></li>
-        <li><i>4</i><div><b>We start January 11</b><span>Your program arrives before day one, and we kick off together.</span></div></li>
-      </ol>
-    </div>
-  </div>
-  <div class="cta">
-    <button class="btn" type="button" data-go="1" id="startbtn">Apply for The Blueprint</button>
-    <span class="note">25 spots · every spot starts with a free 1:1 call with Kim</span>
-  </div>
-</section>
-
-<!-- Q1 avail -->
-<section class="screen" data-q="1" data-key="avail">
-  <div class="top"><button class="back" type="button" aria-label="Back">‹</button><div class="bar"></div><span class="count">1 of 7</span></div>
-  <div class="head"><h1>How much time can you realistically train?</h1><p>Kim recommends 3 days a week, about 60 minutes each. Choose what truly fits your life.</p></div>
-  <div class="grp">
-    <div class="glab"><span>Days per week</span><span class="gval" id="v-realDays"></span></div>
-    <div class="chips c3" data-f="realDays"><button class="chip" type="button" data-v="2"><b>2</b><small>days</small></button><button class="chip" type="button" data-v="3"><span class="rec">KIM RECOMMENDS</span><b>3</b><small>days</small></button><button class="chip" type="button" data-v="4"><b>4</b><small>days</small></button></div>
-  </div>
-  <div class="grp">
-    <div class="glab"><span>Minutes per workout</span><span class="gval" id="v-sessionLen"></span></div>
-    <div class="chips c3" data-f="sessionLen"><button class="chip" type="button" data-v="45 min"><b>45</b><small>min</small></button><button class="chip" type="button" data-v="60 min"><span class="rec">KIM RECOMMENDS</span><b>60</b><small>min</small></button><button class="chip" type="button" data-v="75 min"><b>75</b><small>min</small></button></div>
-  </div>
-  <div class="sum" id="avail-sum" hidden><span class="eyebrow" style="font-size:12px">YOUR WEEK</span><span id="avail-txt"></span><span class="muted" style="font-size:14px;line-height:1.4">Kim builds your weekly plan around this.</span></div>
-  <div class="cta"><button class="btn next" type="button" disabled>Next</button></div>
-</section>
-
-<!-- Q2 days -->
-<section class="screen" data-q="2" data-key="days">
-  <div class="top"><button class="back" type="button" aria-label="Back">‹</button><div class="bar"></div><span class="count">2 of 7</span></div>
-  <div class="head"><h1 id="days-h">Which 3 days work best?</h1><p id="days-p">The Blueprint is built around 3 workouts a week. Treat them like appointments.</p></div>
-  <div class="days" id="days"></div>
-  <div class="card" id="week" hidden><span class="eyebrow">YOUR WEEK</span><span id="weektxt" style="white-space:pre-line"></span><span class="muted" style="font-size:14px">A rest day between workouts is ideal.</span></div>
-  <span class="note" id="daycount">Pick 3 days</span>
-  <div class="cta"><button class="btn next" type="button" disabled>Next</button></div>
-</section>
-
-<!-- Q3 goal -->
-<section class="screen" data-q="3" data-key="goal">
-  <div class="top"><button class="back" type="button" aria-label="Back">‹</button><div class="bar"></div><span class="count">3 of 7</span></div>
-  <div class="head"><h1>What’s your main goal?</h1><p>Pick the one that matters most right now.</p></div>
-  <div class="opts">
-    <button class="opt" type="button" data-v="Lose body fat"><span><b>Lose body fat</b><small>Feel leaner and lighter</small></span><span class="dot"></span></button>
-    <button class="opt" type="button" data-v="Build muscle"><span><b>Build muscle</b><small>Get stronger and more defined</small></span><span class="dot"></span></button>
-    <button class="opt" type="button" data-v="Lose fat while building muscle"><span><b>Lose fat while building muscle</b><small>Body recomposition</small></span><span class="dot"></span></button>
-    <button class="opt" type="button" data-v="Feel healthier and move better"><span><b>Feel healthier and move better</b><small>Energy, mobility, longevity</small></span><span class="dot"></span></button>
-  </div>
-  <div class="cta"><button class="btn next" type="button" disabled>Next</button></div>
-</section>
-
-<!-- Q4 experience -->
-<section class="screen" data-q="4" data-key="experience">
-  <div class="top"><button class="back" type="button" aria-label="Back">‹</button><div class="bar"></div><span class="count">4 of 7</span></div>
-  <div class="head"><h1>Have you strength trained before?</h1><p>No wrong answer. This helps Kim start you at the right level.</p></div>
-  <div class="opts">
-    <button class="opt" type="button" data-v="Brand new"><span><b>Brand new</b><small>I’ve never lifted weights before</small></span><span class="dot"></span></button>
-    <button class="opt" type="button" data-v="Some experience"><span><b>Some experience</b><small>I’ve tried it, but not consistently</small></span><span class="dot"></span></button>
-    <button class="opt" type="button" data-v="Getting back into it"><span><b>Getting back into it</b><small>I used to train and took a break</small></span><span class="dot"></span></button>
-    <button class="opt" type="button" data-v="Yes, I’m comfortable"><span><b>Yes, I’m comfortable</b><small>I know my way around the weights</small></span><span class="dot"></span></button>
-  </div>
-  <div class="cta"><button class="btn next" type="button" disabled>Next</button></div>
-</section>
-
-<!-- Q5 where -->
-<section class="screen" data-q="5" data-key="where">
-  <div class="top"><button class="back" type="button" aria-label="Back">‹</button><div class="bar"></div><span class="count">5 of 7</span></div>
-  <div class="head"><h1>Where will you train?</h1><p>Kim recommends a gym. Every workout also has a home version, so tell Kim what you're working with.</p></div>
-  <div class="opts">
-    <button class="opt" type="button" data-v="Gym"><span><b>Gym <em class="orec">KIM RECOMMENDS</em></b><small>Machines, cables, barbells and dumbbells</small></span><span class="dot"></span></button>
-    <button class="opt" type="button" data-v="Home gym"><span><b>Home gym</b><small>A rack, barbell, bench or weights at home</small></span><span class="dot"></span></button>
-    <button class="opt" type="button" data-v="Home, minimal equipment"><span><b>Home, minimal equipment</b><small>A few dumbbells and resistance bands</small></span><span class="dot"></span></button>
-    <button class="opt" type="button" data-v="A mix"><span><b>A mix</b><small>Gym some days, home others</small></span><span class="dot"></span></button>
-  </div>
-  <div class="eqbox" id="eqbox" hidden>
-    <div class="eqh">What do you have at home? <span>Tap all that apply</span></div>
-    <div class="eqtags" id="eqtags">
-      <button type="button" class="eqt">Dumbbells</button><button type="button" class="eqt">Kettlebells</button><button type="button" class="eqt">Resistance bands</button><button type="button" class="eqt">Barbell + plates</button><button type="button" class="eqt">Squat rack</button><button type="button" class="eqt">Bench</button><button type="button" class="eqt">Cable machine</button><button type="button" class="eqt">Pull-up bar</button>
-    </div>
-    <input id="eqother" type="text" maxlength="120" placeholder="Anything else? (optional)" aria-label="Other equipment at home">
-  </div>
-  <div class="cta"><button class="btn next" type="button" disabled>Next</button></div>
-</section>
-
-<!-- Q6 zoom -->
-<section class="screen" data-q="6" data-key="zoom">
-  <div class="top"><button class="back" type="button" aria-label="Back">‹</button><div class="bar"></div><span class="count">6 of 7</span></div>
-  <div class="head"><h1>Which night works for the weekly community meeting?</h1><p>Every week we meet for a short educational topic, the week’s habit and your questions.</p></div>
-  <div class="opts">
-    <button class="opt" type="button" data-v="Tuesday evenings"><span><b>Tuesday evenings</b></span><span class="dot"></span></button>
-    <button class="opt" type="button" data-v="Thursday evenings"><span><b>Thursday evenings</b></span><span class="dot"></span></button>
-    <button class="opt" type="button" data-v="Either works"><span><b>Either works</b></span><span class="dot"></span></button>
-    <button class="opt" type="button" data-v="Neither works for me"><span><b>Neither works for me</b><small>Kim will keep you in the loop each week</small></span><span class="dot"></span></button>
-  </div>
-  <div class="cta"><button class="btn next" type="button" disabled>Next</button></div>
-</section>
-
-<!-- Q7 injuries -->
-<section class="screen" data-q="7" data-key="injuryYN">
-  <div class="top"><button class="back" type="button" aria-label="Back">‹</button><div class="bar"></div><span class="count">7 of 7</span></div>
-  <div class="head"><h1>Health and injury history</h1><p>Do you have any current injuries, past surgeries or conditions that affect how you move or train? Kim reviews every response personally before your program is built.</p></div>
-  <div class="two">
-    <button class="opt" type="button" data-v="no">No</button>
-    <button class="opt" type="button" data-v="yes">Yes</button>
-  </div>
-  <label class="f" id="injbox" hidden><span>Please describe the area, what happened and what movements aggravate it</span><textarea id="injuries" rows="4" maxlength="1500" placeholder="e.g. Left knee: discomfort with deep squats. ACL repair in 2021, cleared by physical therapy."></textarea></label>
-  <div class="card" id="injnote" hidden style="flex-direction:row;gap:10px;align-items:flex-start;border:1px solid rgba(141,181,255,.35)"><b style="color:#8DB5FF">✓</b><span class="muted" style="font-size:14px;line-height:1.45">Your safety comes first. Before your program is delivered, Kim will send you an additional waiver to sign and ask for written clearance from your doctor or physical therapist.</span></div>
-  <div class="card" style="flex-direction:row;gap:10px;align-items:flex-start"><b style="color:#8DB5FF">i</b><span class="muted" style="font-size:14px;line-height:1.4">Please consult your physician before starting any new exercise program, especially if you have a medical condition, are pregnant or postpartum, or are recovering from an injury or surgery. TRAIN does not replace medical care.</span></div>
-  <div class="card" id="legalnote" style="flex-direction:row;gap:10px;align-items:flex-start"><b style="color:#8DB5FF">§</b><span class="muted" style="font-size:14px;line-height:1.45"><b style="color:#F4F5F7">Before you start:</b> your program link includes TRAIN’s legal documents, a liability waiver and release of claims, the Terms of Service and the Privacy Policy. You’ll review and sign them before your first workout, and your program opens once they’re signed.</span></div>
-  <div class="cta"><button class="btn next" type="button" disabled>Next</button></div>
-</section>
-
-<!-- Details -->
-<section class="screen" id="s-details">
-  <div class="top"><button class="back" type="button" aria-label="Back">‹</button><span class="muted" style="flex:1;font-size:15px">Last step</span></div>
-  <div class="head"><h1>Where should Kim reach you?</h1></div>
-  <form id="form" style="display:flex;flex-direction:column;gap:14px" novalidate>
-    <label class="f"><span>First and last name</span><input type="text" id="name" autocomplete="name" maxlength="80"></label>
-    <label class="f"><span>Email</span><input type="email" id="email" autocomplete="email" inputmode="email" maxlength="120"></label>
-    <button type="button" class="sugg" id="sugg" hidden></button>
-    <input class="hp" type="text" id="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-  </form>
-  <div class="card">
-    <span class="eyebrow" id="membhead">HOW THE BLUEPRINT WORKS</span>
-    <span class="soft" id="membtxt">Applying and your onboarding call are free. If The Blueprint is a good fit, Kim sends you your payment link personally: $150 a month, renews monthly until you cancel. Cancel anytime.</span>
-  </div>
-  <label class="check"><input type="checkbox" id="agree"><span>I agree to the <a href="https://www.kimvallescoaching.com/terms" target="_blank" rel="noopener">Terms</a> and <a href="https://www.kimvallescoaching.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>, and understand the membership renews monthly until I cancel.</span></label>
-  <div class="cta"><div class="err" id="err"></div><button class="btn" type="button" id="send" disabled>Send my request</button></div>
-</section>
-
-<!-- Done -->
-<section class="screen" id="s-done">
-  <span class="logo">TRAIN</span>
-  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px">
-    <span class="big">✓</span>
-    <h1 id="donehead" style="font-size:34px;line-height:1.1">Thank you.</h1>
-    <p class="soft" id="donetxt" style="font-size:17px;line-height:1.5">Every Blueprint spot starts with a free 1:1 onboarding call. Pick your time now: it takes 30 seconds.</p>
-    <a class="btn" id="bookcall" href="https://train.kimvallescoaching.com/call" style="text-decoration:none;display:flex;align-items:center;justify-content:center">Book your 1:1 call with Kim</a>
-    <div class="card" style="gap:12px">
-      <span class="eyebrow">WHAT HAPPENS NEXT</span>
-      <div class="pt" style="font-size:15px"><span class="tick" style="width:26px;height:26px;font-size:13px">1</span>Book your free 30-minute call: FaceTime or phone, Jan 2–9.</div>
-      <div class="pt" style="font-size:15px"><span class="tick" style="width:26px;height:26px;font-size:13px">2</span>On the call: your goals, your experience and a first look at TRAIN.</div>
-      <div class="pt" style="font-size:15px"><span class="tick" style="width:26px;height:26px;font-size:13px">3</span>If it’s a good fit, Kim sends your payment link personally, and we start January 11.</div>
+    <div class="b">
+      <div class="b-img" style="background-image:url('hero_full.jpg')"></div>
+      <div class="b-in"><div class="b-k">PHASE 03 · WEEKS 9–12</div><h3>Confidence</h3><p class="b-d">Own the process. Make strength a lifelong practice.</p><p class="b-sub"><span>6–10 reps on selected lifts</span> · Strength &amp; independence</p>
+        <div class="wk"><div class="wk-t"><span>09</span><b>Understanding Body Composition</b></div><p><em>Meeting:</em> Strength versus hypertrophy, the myth of toning, muscle versus fat, scale fluctuations and measuring progress beyond body weight.</p></div>
+        <div class="wk"><div class="wk-t"><span>10</span><b>Consistency Over Perfection</b></div><p><em>Meeting:</em> The minimum effective workout, navigating busy weeks, motivation versus discipline, exercise substitutions and overcoming the all-or-nothing mentality.</p></div>
+        <div class="wk"><div class="wk-t"><span>11</span><b>Build Your Own Program</b></div><p><em>Meeting:</em> Training splits, exercise selection, exercise order, weekly training volume, frequency and structuring a training week around personal goals and lifestyle.</p></div>
+        <div class="wk"><div class="wk-t"><span>12</span><b>Reflect, Retest &amp; Celebrate</b></div><p><em>Meeting:</em> Revisiting baseline performance, assessing physical and mental progress, reflecting on lessons learned and establishing goals for the next training block.</p></div>
+        <div class="b-go">Learn how to continue.</div>
+      </div>
     </div>
   </div>
-  <div class="cta" style="margin-top:0;gap:6px"><span class="note">We’ll email you at <b id="doneemail" style="color:#F4F5F7"></b></span><span class="note">Wrong email? <a href="#" id="fixemail">Go back and fix it</a></span><span class="note">Check your inbox (and spam) for an email from Kim Valles Coaching, LLC.</span></div>
-</section>
+  <p class="why">The purpose of The Blueprint is not simply to provide women with 12 weeks of workouts. <b>It is to equip them with the knowledge, tools and confidence to make strength training a lifelong practice.</b></p>
+</div></section>
 
-</main>
-<script>
-(function () {
-  var API = 'https://script.google.com/macros/s/AKfycbyXq5X8ng5u2oXHdXW9P5tjk3UhU64T3VHxKIWEApdkBy45q3FQNnEoVQ6Benvztuie/exec';
-  var A = { days: [] }, screens = [].slice.call(document.querySelectorAll('.screen')), cur = 0;
-  var $ = function (id) { return document.getElementById(id); };
-  function show(i) {
-    screens[cur].classList.remove('on'); cur = i; screens[cur].classList.add('on');
-    window.scrollTo(0, 0);
-    if (history.replaceState) history.replaceState(null, '', '#' + i);
-  }
-  // progress bars
-  document.querySelectorAll('[data-q]').forEach(function (s) {
-    var q = +s.dataset.q, bar = s.querySelector('.bar');
-    for (var i = 1; i <= 7; i++) { var b = document.createElement('span'); if (i <= q) b.className = 'f'; bar.appendChild(b); }
-  });
-  document.querySelectorAll('[data-go]').forEach(function (b) { b.onclick = function () { show(+b.dataset.go); }; });
-  document.querySelectorAll('.back').forEach(function (b) { b.onclick = function () { show(Math.max(0, cur - 1)); }; });
-  document.querySelectorAll('.next').forEach(function (b) { b.onclick = function () { show(cur + 1); }; });
-  // single-choice questions
-  document.querySelectorAll('[data-q]').forEach(function (s) {
-    var key = s.dataset.key, next = s.querySelector('.next');
-    s.querySelectorAll('.opt').forEach(function (o) {
-      o.onclick = function () {
-        s.querySelectorAll('.opt').forEach(function (x) { x.classList.toggle('sel', x === o); });
-        A[key] = o.dataset.v;
-        if (key === 'where') { var eb = $('eqbox'); if (eb) eb.hidden = o.dataset.v === 'Gym'; }
-        if (key === 'injuryYN') { $('injbox').hidden = o.dataset.v !== 'yes'; $('injnote').hidden = o.dataset.v !== 'yes'; if (o.dataset.v === 'yes') $('injuries').focus(); updInj(); }
-        else next.disabled = false;
-      };
-    });
-  });
-  document.querySelectorAll('#eqtags .eqt').forEach(function (t) { t.onclick = function () { t.classList.toggle('on'); t.setAttribute('aria-pressed', t.classList.contains('on')); }; });
-  // availability: days per week + minutes per workout (both needed)
-  document.querySelectorAll('.chips').forEach(function (g) {
-    g.querySelectorAll('.chip').forEach(function (c) {
-      c.onclick = function () {
-        g.querySelectorAll('.chip').forEach(function (x) { x.classList.toggle('sel', x === c); });
-        A[g.dataset.f] = c.dataset.v;
-        $('v-' + g.dataset.f).textContent = g.dataset.f === 'realDays' ? c.dataset.v + ' days' : c.dataset.v;
-        var both = A.realDays && A.sessionLen;
-        document.querySelector('[data-key="avail"] .next').disabled = !both;
-        if (both) {
-          syncDays();
-          var t = parseInt(A.realDays, 10) * parseInt(A.sessionLen, 10), hr = Math.floor(t / 60), mn = t % 60, plus = /\+/.test(A.realDays + A.sessionLen);
-          $('avail-txt').textContent = (hr ? hr + (hr > 1 ? ' hours' : ' hour') : '') + (hr && mn ? ' ' : '') + (mn ? mn + ' min' : '') + (plus ? '+' : '') + ' of training a week';
-          $('avail-sum').hidden = false;
-        }
-      };
-    });
-  });
-  function updInj() {
-    var n = document.querySelector('[data-key="injuryYN"] .next');
-    n.disabled = !A.injuryYN || (A.injuryYN === 'yes' && !$('injuries').value.trim());
-  }
-  $('injuries').oninput = updInj;
-  // days: how many to pick comes from question 4 (2, 3, 4 or 5)
-  var D = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], SPLIT = { 2: ['Full Body A', 'Full Body B'], 3: ['Lower Strength', 'Upper Strength', 'Full Body'], 4: ['Lower Strength', 'Upper Strength', 'Full Body', 'Glutes & Core'] };
-  function need() { return Math.min(4, Math.max(2, parseInt(A.realDays, 10) || 3)); }
-  function drawDays() {
-    var n = need(), k = A.days.length;
-    document.querySelectorAll('.day').forEach(function (x, j) { var on = A.days.indexOf(D[j]) >= 0; x.classList.toggle('sel', on); x.querySelector('i').textContent = on ? '✓' : ''; });
-    $('daycount').textContent = k === n ? n + ' of ' + n + ' picked' : 'Pick ' + (n - k) + ' more';
-    $('week').hidden = k !== n;
-    $('weektxt').textContent = A.days.map(function (x, i) { return x + ' · ' + SPLIT[n][i]; }).join('\n');
-    document.querySelector('[data-key="days"] .next').disabled = k !== n;
-  }
-  window.syncDays = function () {
-    var n = need();
-    $('days-h').textContent = 'Which ' + n + ' days work best?';
-    $('days-p').textContent = (n === 3 ? 'Kim’s recommended week: ' : 'Your Blueprint week: ') + n + ' workouts. Treat them like appointments.';
-    if (A.days.length > n) A.days = A.days.slice(0, n);
-    drawDays();
-  };
-  D.forEach(function (d) {
-    var b = document.createElement('button'); b.type = 'button'; b.className = 'day'; b.innerHTML = d.toUpperCase() + '<i></i>';
-    b.onclick = function () {
-      var i = A.days.indexOf(d);
-      if (i >= 0) A.days.splice(i, 1); else if (A.days.length < need()) A.days.push(d); else return;
-      A.days.sort(function (x, y) { return D.indexOf(x) - D.indexOf(y); });
-      drawDays();
-    };
-    $('days').appendChild(b);
-  });
-  // details
-  var DOMS = ['gmail.com', 'yahoo.com', 'hotmail.com', 'outlook.com', 'icloud.com', 'aol.com', 'me.com', 'live.com', 'msn.com', 'comcast.net', 'att.net', 'sbcglobal.net', 'protonmail.com', 'proton.me', 'ymail.com', 'mail.com', 'mac.com', 'gmx.com', 'hey.com', 'verizon.net', 'cox.net'];
-  function lev(a, b) { var d = [], i, j; for (i = 0; i <= a.length; i++) { d[i] = [i]; } for (j = 1; j <= b.length; j++) d[0][j] = j;
-    for (i = 1; i <= a.length; i++) for (j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; }
-  function suggest(v) {
-    var m = v.trim().toLowerCase().match(/^([^@\s]+)@([^@\s]+)$/); if (!m) return '';
-    var dom = m[2].replace(/\.(con|cmo|ocm|vom|comm|co|cm|om|c)$/, '.com');
-    if (DOMS.indexOf(m[2]) >= 0) return '';
-    var best = '', bd = 3;
-    DOMS.forEach(function (d) { var x = lev(dom, d); if (x < bd) { bd = x; best = d; } });
-    if (!best && dom !== m[2] && /\.com$/.test(dom)) best = dom;
-    return best && best !== m[2] ? m[1] + '@' + best : '';
-  }
-  function updSugg() { var g = suggest($('email').value); $('sugg').hidden = !g; if (g) { $('sugg').innerHTML = ''; $('sugg').appendChild(document.createTextNode('Did you mean ')); var b = document.createElement('b'); b.textContent = g; $('sugg').appendChild(b); $('sugg').appendChild(document.createTextNode('? Tap to fix')); $('sugg').dataset.v = g; } }
-  $('sugg').onclick = function () { $('email').value = $('sugg').dataset.v; $('sugg').hidden = true; updSend(); };
-  $('email').addEventListener('blur', updSugg);
-  $('email').addEventListener('input', function () { if (!$('sugg').hidden) updSugg(); });
-  $('fixemail').onclick = function (e) { e.preventDefault(); show(screens.length - 2); $('email').focus(); };
-  function okEmail(v) { return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v.trim()); }
-  function updSend() { $('send').disabled = !($('name').value.trim() && okEmail($('email').value) && $('agree').checked); $('err').textContent = ''; }
-  ['name', 'email'].forEach(function (k) { $(k).oninput = updSend; }); $('agree').onchange = updSend;
-  $('form').onsubmit = function (e) { e.preventDefault(); if (!$('send').disabled) $('send').click(); };
-  var TIER = '';
-  document.querySelectorAll('.plan').forEach(function (p) {
-    p.onclick = function () {
-      TIER = p.getAttribute('data-tier');
-      document.querySelectorAll('.plan').forEach(function (q) { q.setAttribute('aria-checked', q === p ? 'true' : 'false'); });
-      var sb = $('startbtn'); sb.disabled = false; sb.textContent = 'Get started';
-      $('membtxt').textContent = TIER === 'plus'
-        ? 'Applying is free. You’ll get an email with your link to join TRAIN Strength+ ($150 a month, renews monthly until you cancel). Right after you join, you book your 1:1 onboarding call with Kim. Cancel online anytime.'
-        : 'Applying is free. After your 1:1 onboarding call with Kim, you’ll get your link to join TRAIN Strength: $150 a month, renews monthly until you cancel. Cancel online anytime.';
-    };
-  });
-  $('send').onclick = function () {
-    var btn = $('send'); btn.disabled = true; btn.textContent = 'Sending…';
-    var body = { action: 'apply', program: 'blueprint', zoom: A.zoom, name: $('name').value.trim(), email: $('email').value.trim(), goal: A.goal, experience: A.experience, where: (function () { var w = A.where || ''; if (w === 'Gym') return w; var eq = [].slice.call(document.querySelectorAll('#eqtags .eqt.on')).map(function (t) { return t.textContent; }), o = ($('eqother').value || '').trim(); if (o) eq.push(o); return eq.length ? w + ' · Home setup: ' + eq.join(', ') : w; })(), equipment: [].slice.call(document.querySelectorAll('#eqtags .eqt.on')).map(function (t) { return t.textContent; }).concat(($('eqother').value || '').trim() ? [($('eqother').value || '').trim()] : []).join(', '),
-      days: A.days, realDays: A.realDays, sessionLen: A.sessionLen, injuries: A.injuryYN === 'yes' ? $('injuries').value.trim() : 'None', tier: 'strength', agree: true, website: $('website').value };
-    var tries = 0;
-    function post() {
-      tries++;
-      return fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(body) })
-        .then(function (r) { return r.json(); })
-        .then(function (r) {
-          // Google Sheets sometimes times out for a moment: try again once by itself (safe: a repeat is never added twice)
-          if (r.error && /^Server error/i.test(r.error) && tries < 3) return new Promise(function (ok) { setTimeout(ok, 2000); }).then(post);
-          return r;
-        }, function (e) { if (tries < 3) return new Promise(function (ok) { setTimeout(ok, 2000); }).then(post); throw e; });
-    }
-    post()
-      .then(function (r) {
-        if (r.error && /^Server error/i.test(r.error)) throw new Error('busy');
-        if (r.error) throw new Error(r.error);
-        var first = body.name.split(/\s+/)[0];
-        $('doneemail').textContent = body.email;
-        try { $('bookcall').href = 'https://train.kimvallescoaching.com/call?name=' + encodeURIComponent(body.name) + '&email=' + encodeURIComponent(body.email); } catch (x) {}
-        if (r.approved || r.already) { var bc = $('bookcall'); if (bc) bc.style.display = 'none'; }
-        $('donehead').textContent = 'Thank you, ' + first + '.';
-        var setSteps = function (steps) { var pts = document.querySelectorAll('#s-done .pt'); for (var i = 0; i < pts.length && i < steps.length; i++) pts[i].lastChild.textContent = steps[i]; };
-        if (r.call && A.injuryYN !== 'yes') {
-          $('donehead').textContent = 'Thank you, ' + first + '.';
-          $('donetxt').textContent = 'Every Blueprint spot starts with a free 1:1 onboarding call. Pick your time now: it takes 30 seconds.';
-          setSteps(['Book your free 30-minute call: FaceTime or phone, Jan 2–9.', 'On the call: your goals, your experience and a first look at TRAIN.', 'If it’s a good fit, Kim sends your payment link personally, and we start January 11.']);
-        }
-        else if (r.approved && TIER === 'plus') {
-          $('donehead').textContent = 'Almost there, ' + first + '!';
-          $('donetxt').textContent = 'Check your inbox for your TRAIN Strength+ link to join ($150 a month).';
-          setSteps(['Open the email from Kim (check spam or promotions if it’s not there in a few minutes).', 'Join with this same email address.', 'Right after you join, you get a link to book your 1:1 onboarding call with Kim.']);
-        }
-        else if (r.approved) {
-          $('donehead').textContent = 'You’re in, ' + first + '!';
-          $('donetxt').textContent = 'Check your inbox: your link to join TRAIN Strength is on its way.';
-          setSteps(['Open the email from Kim (check spam or promotions if it’s not there in a few minutes).', 'Join with this same email address.', 'Your TRAIN program arrives in your inbox a few minutes later.']);
-        }
-        else if (!r.already && A.injuryYN === 'yes') {
-          $('donehead').textContent = 'Thank you, ' + first + '.';
-          $('donetxt').textContent = 'Thank you for sharing your health history. Your safety comes first, so Kim reviews it personally. Pick a time for your 1:1 onboarding call now and you can talk it through together.';
-          setSteps(['Book your 30-minute onboarding call: FaceTime or phone, Jan 2–9.', 'Sign the additional waiver and send written clearance from your doctor or physical therapist.', 'Once both are in, your program is built around what you shared and sent to your inbox.']);
-        }
-        else if (r.already === 'approved') { $('donehead').textContent = 'You’re already approved, ' + first + '!'; $('donetxt').textContent = 'Check your inbox for Kim’s email with your link to join.'; }
-        else if (r.already === 'active') { $('donehead').textContent = 'You’re already a member, ' + first + '!'; $('donetxt').textContent = 'Your program link is in your welcome email. Can’t find it? Just reply to any email from Kim.'; }
-        show(screens.length - 1);
-      })
-      .catch(function (e) {
-        btn.disabled = false; btn.textContent = 'Send my request';
-        $('err').textContent = (e && e.message && !/fetch|network|JSON|busy/i.test(e.message)) ? e.message : 'Something went wrong on our end. Please wait a minute and tap Send my request again.';
-      });
-  };
-})();
-</script>
-<script>/* Inside TRAIN carousel dots */(function(){var t=document.getElementById('w3track'),d=document.getElementById('w3dots');if(!t||!d)return;var dots=d.children;function upd(){var c=t.scrollLeft+t.clientWidth/2,best=0,bd=1e9;[].forEach.call(t.children,function(s,i){var m=s.offsetLeft+s.offsetWidth/2,x=Math.abs(m-c);if(x<bd){bd=x;best=i;}});[].forEach.call(dots,function(x,i){x.classList.toggle('on',i===best);});}t.addEventListener('scroll',function(){requestAnimationFrame(upd);},{passive:true});[].forEach.call(dots,function(x,i){x.onclick=function(){var s=t.children[i];t.scrollTo({left:s.offsetLeft-(t.clientWidth-s.offsetWidth)/2,behavior:'smooth'});};});upd();})();</script>
+
+<section class="ba"><div class="w">
+  <div class="k">Kim Valles Coaching</div>
+  <h2 class="h2">Before <i>and after</i></h2>
+  <div class="ba-g">
+    <figure><div class="ba-p"><div class="ba-i"><img src="before_after.jpg" width="1068" height="924" alt="Before and after photos side by side: a client in a gray sports bra and blue shorts, facing the camera"><div class="ba-d"><span>June 15, 2026</span><span>August 20, 2026</span></div></div>
+      <div class="ba-s"><div><small>Before</small><b>145.8 lb</b><span>38.5% body fat</span></div><div><small>After</small><b>136.5 lb</b><span>32.3% body fat</span></div></div></div>
+      <figcaption><b>Client</b>9.3 lb down and 6.2 points less body fat in just over 9 weeks.</figcaption></figure>
+    <figure><div class="ba-i ba-n"><img src="glute_growth.jpg" width="1179" height="1486" alt="Before and after photos side by side: a client in gray shorts, then in red shorts, from the side"><div class="ba-d"><span>January 2024</span><span>January 2026</span></div></div><figcaption><b>Client for 2+ years</b>Glute growth</figcaption></figure>
+    <figure><div class="ba-i ba-n"><img src="body_recomp.jpg" width="1179" height="1486" alt="Before and after photos side by side: Kim Valles in a black two-piece, from the side"><div class="ba-d"><span>April 2024</span><span>April 2026</span></div></div><figcaption><b>Me, Kim</b>2 years of body recomposition: building muscle while losing fat.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="price" id="price"><div class="w center"><h2 class="h2" style="margin-top:0">Membership</h2>
+  <div class="mb"><div class="tp"><div><div class="amt">$150<small>/month</small></div></div><a class="btn d1" href="https://train.kimvallescoaching.com/apply">Apply to The Blueprint</a></div><div class="meta"><span>Cancel anytime</span><span>Starts Monday, January 11</span></div><ul>
+      <li>Your own private TRAIN program link</li>
+      <li>12 weeks of workouts with video demos</li>
+      <li>A weekly educational topic</li>
+      <li>Gym and home versions of every workout</li>
+      <li>Habits, milestones and recovery plans</li>
+      <li>Weekly community meeting with Kim</li>
+    </ul><a class="btn d2" href="https://train.kimvallescoaching.com/apply">Apply to The Blueprint</a></div></div></section>
+
+<section class="faq"><div class="w">
+  <div><div class="k">Questions</div><h2 class="h2">Good to know</h2></div>
+  <div>
+    <details><summary>I've never lifted before. Is this for me?</summary><p>Yes. It was made for beginners. Block 1 is all about learning the movements with lighter weights, and every exercise has an easier option.</p></details>
+    <details><summary>How much time do I need?</summary><p>When you apply, you choose your training days and how long you have for each workout. Then you keep those days for all 12 weeks.</p></details>
+    <details><summary>Do I need a gym?</summary><p>A gym is best, but every workout has a home version with bodyweight, dumbbells or bands.</p></details>
+    <details><summary>What if I miss a meeting?</summary><p>Life happens. Your workouts, habits and weekly topic are all in your TRAIN link, so you can keep going even if you miss one.</p></details>
+    <details><summary>Can I cancel?</summary><p>Yes. It's $150 a month and you can cancel anytime.</p></details>
+    <details><summary>How do I join?</summary><p>Tap Apply to The Blueprint, fill in a short application and book a free 1:1 call with me. If it’s a good fit, I’ll send you your payment link personally.</p></details>
+  </div>
+</div></section>
+
+<section class="end"><div class="w">
+  <div class="k">Starts Monday, January 11</div>
+  <div class="row"><a class="btn" href="https://train.kimvallescoaching.com/apply">Apply to The Blueprint</a></div>
+</div></section>
+<div class="foot">TRAIN · KIM VALLES COACHING, LLC</div>
 </body>
 </html>
