@@ -207,6 +207,31 @@ details p{margin:10px 0 0;color:var(--mut);font-size:16.5px;max-width:560px}
 .ba-n .ba-d{bottom:4.5%}@media(min-width:861px){.ba-n .ba-d span{font-size:clamp(11.5px,1.25vw,15px);padding:5px clamp(7px,.9vw,12px)}}
 .end{padding:80px 0 76px}.end .k{font-size:22px;letter-spacing:.1em}.end .row{margin-top:26px}
 @media(max-width:480px){.end .k{font-size:18px}}
+/* phone preview carousel */
+.ph{padding:88px 0;border-top:1px solid var(--line);overflow:hidden}
+.ph .p{text-wrap:balance}
+.ph-h{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.ph-a{display:flex;gap:10px;flex:none}
+.ph-a button{width:50px;height:50px;padding:0;border:0;border-radius:50%;background:var(--ink2);box-shadow:inset 0 0 0 1px #3A3E46;color:var(--txt);cursor:pointer;display:grid;place-items:center}
+.ph-a button:hover{box-shadow:inset 0 0 0 1px var(--blue2)}
+.ph-a button:disabled{opacity:.35;cursor:default}
+.ph-t{--pw:270px;--pad:max(24px,calc((100vw - 1080px)/2 + 24px));list-style:none;margin:0;padding:44px var(--pad) 20px;display:flex;gap:40px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--pad);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.ph-t::-webkit-scrollbar{display:none}
+.ph-t:focus-visible{outline:2px solid var(--blue2);outline-offset:-4px}
+.ph-t li{flex:0 0 var(--pw);scroll-snap-align:start}
+.ph-f{position:relative;border-radius:44px;padding:9px;background:#05060A;box-shadow:inset 0 0 0 1.5px #3B404B,0 0 0 1px #000,0 0 34px rgba(76,141,255,.3)}
+.ph-s{border-radius:35px;overflow:hidden;background:#0E0F12}
+.ph-b{position:relative;height:36px;display:flex;align-items:center;justify-content:space-between;padding:4px 20px 0 26px;font:600 13px/1 Outfit,sans-serif;color:#fff}
+.ph-b:before{content:"";position:absolute;left:50%;top:9px;width:76px;height:21px;margin-left:-38px;border-radius:99px;background:#000}
+.ph-s img{display:block;width:100%;height:auto;aspect-ratio:640/1296;background:#15171B}
+.ph-t h3{margin:24px 0 0;font:600 20px/1.25 Urbanist,Outfit,sans-serif;text-align:center}
+.ph-t li p{margin:6px 0 0;color:#C9CDD4;font-size:16px;line-height:1.45;text-align:center;text-wrap:balance}
+.ph-d{display:flex;justify-content:center;gap:8px;margin-top:14px}
+.ph-d i{width:7px;height:7px;border-radius:99px;background:#3A3E46;transition:width .2s ease,background .2s ease}
+.ph-d i.on{width:22px;background:var(--blue)}
+.ph-n{margin:18px 0 0;text-align:center;color:var(--mut);font-size:14px}
+@media(max-width:860px){.ph{padding:64px 0}.ph-a{display:none}.ph-t{--pw:min(270px,70vw);--pad:calc((100vw - var(--pw))/2);gap:26px;padding-top:34px}.ph-t li{scroll-snap-align:center;scroll-snap-stop:always}}
+@media(min-width:861px){.ph-d{display:none}}
 </style>
 </head>
 <body>
@@ -251,6 +276,31 @@ details p{margin:10px 0 0;color:var(--mut);font-size:16.5px;max-width:560px}
     <li><div class="th" role="img" aria-label="Example chart in TRAIN of weight lifted going up each week" style="--l:100%"><i style="background-image:url('app_4_blocks.jpg');background-size:178.2% auto;background-position:50.3% 46.4%"></i></div><div><h3>Watch yourself get stronger</h3><p>Log your weights, see last week’s numbers next to today’s, and celebrate every personal record.</p></div></li>
   </ul>
 </div></section>
+
+<section class="ph" id="inside"><div class="w ph-h"><div>
+  <h2 class="h2" style="margin-top:0">See it <i>on your phone</i></h2>
+  <p class="p">A look inside your private TRAIN program link.</p></div>
+  <div class="ph-a"><button type="button" aria-label="Previous screens"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" aria-label="Next screens"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
+  <ul class="ph-t" tabindex="0" aria-label="Screens from the program, swipe to see more">
+    <li><div class="ph-f"><div class="ph-s"><div class="ph-b"><span aria-hidden="true">9:41</span><svg viewBox="0 0 46 12" width="46" height="12" fill="#fff" aria-hidden="true"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.5" y="5" width="3" height="7" rx="1"/><rect x="9" y="2.5" width="3" height="9.5" rx="1"/><rect x="13.5" y="0" width="3" height="12" rx="1"/><rect x="23.5" y=".5" width="19" height="11" rx="3" fill="none" stroke="#fff" opacity=".6"/><rect x="25.5" y="2.5" width="15" height="7" rx="1.5"/><rect x="43.5" y="4" width="1.8" height="4" rx=".9" opacity=".6"/></svg></div><img src="phone_1_today.jpg" width="640" height="1296" loading="lazy" decoding="async" alt="Today page for an example member: the week of January 11 and a Lower Strength workout" onerror="var l=this.closest('li'),t=l.parentNode;l.remove();if(!t.children.length)t.closest('section').remove()"></div></div><h3>Open it and go</h3><p>Your week and today’s workout, ready for you.</p></li>
+    <li><div class="ph-f"><div class="ph-s"><div class="ph-b"><span aria-hidden="true">9:41</span><svg viewBox="0 0 46 12" width="46" height="12" fill="#fff" aria-hidden="true"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.5" y="5" width="3" height="7" rx="1"/><rect x="9" y="2.5" width="3" height="9.5" rx="1"/><rect x="13.5" y="0" width="3" height="12" rx="1"/><rect x="23.5" y=".5" width="19" height="11" rx="3" fill="none" stroke="#fff" opacity=".6"/><rect x="25.5" y="2.5" width="15" height="7" rx="1.5"/><rect x="43.5" y="4" width="1.8" height="4" rx=".9" opacity=".6"/></svg></div><img src="phone_2_train.jpg" width="640" height="1296" loading="lazy" decoding="async" alt="Train page showing Week 1 of 12 with Lower Strength, Upper Strength and Full Body workouts" onerror="var l=this.closest('li'),t=l.parentNode;l.remove();if(!t.children.length)t.closest('section').remove()"></div></div><h3>Your week of workouts</h3><p>Lower, upper and full body, at the gym or at home.</p></li>
+    <li><div class="ph-f"><div class="ph-s"><div class="ph-b"><span aria-hidden="true">9:41</span><svg viewBox="0 0 46 12" width="46" height="12" fill="#fff" aria-hidden="true"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.5" y="5" width="3" height="7" rx="1"/><rect x="9" y="2.5" width="3" height="9.5" rx="1"/><rect x="13.5" y="0" width="3" height="12" rx="1"/><rect x="23.5" y=".5" width="19" height="11" rx="3" fill="none" stroke="#fff" opacity=".6"/><rect x="25.5" y="2.5" width="15" height="7" rx="1.5"/><rect x="43.5" y="4" width="1.8" height="4" rx=".9" opacity=".6"/></svg></div><img src="phone_3_log.jpg" width="640" height="1296" loading="lazy" decoding="async" alt="Goblet squat page with Kim’s form demo video, key point, last time, goal and a place to log each set" onerror="var l=this.closest('li'),t=l.parentNode;l.remove();if(!t.children.length)t.closest('section').remove()"></div></div><h3>Know what to lift</h3><p>Form demo, key cue and last week’s numbers next to today’s.</p></li>
+    <li><div class="ph-f"><div class="ph-s"><div class="ph-b"><span aria-hidden="true">9:41</span><svg viewBox="0 0 46 12" width="46" height="12" fill="#fff" aria-hidden="true"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.5" y="5" width="3" height="7" rx="1"/><rect x="9" y="2.5" width="3" height="9.5" rx="1"/><rect x="13.5" y="0" width="3" height="12" rx="1"/><rect x="23.5" y=".5" width="19" height="11" rx="3" fill="none" stroke="#fff" opacity=".6"/><rect x="25.5" y="2.5" width="15" height="7" rx="1.5"/><rect x="43.5" y="4" width="1.8" height="4" rx=".9" opacity=".6"/></svg></div><img src="phone_4_cal.jpg" width="640" height="1296" loading="lazy" decoding="async" alt="Calendar of all 12 weeks in three blocks: Foundation, Strength and Confidence" onerror="var l=this.closest('li'),t=l.parentNode;l.remove();if(!t.children.length)t.closest('section').remove()"></div></div><h3>All 12 weeks, mapped out</h3><p>Life happens. Tap a day to move a workout.</p></li>
+    <li><div class="ph-f"><div class="ph-s"><div class="ph-b"><span aria-hidden="true">9:41</span><svg viewBox="0 0 46 12" width="46" height="12" fill="#fff" aria-hidden="true"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.5" y="5" width="3" height="7" rx="1"/><rect x="9" y="2.5" width="3" height="9.5" rx="1"/><rect x="13.5" y="0" width="3" height="12" rx="1"/><rect x="23.5" y=".5" width="19" height="11" rx="3" fill="none" stroke="#fff" opacity=".6"/><rect x="25.5" y="2.5" width="15" height="7" rx="1.5"/><rect x="43.5" y="4" width="1.8" height="4" rx=".9" opacity=".6"/></svg></div><img src="phone_5_food.jpg" width="640" height="1296" loading="lazy" decoding="async" alt="Recipes page with four of Kim’s recipes: salmon, shrimp pasta, a chicken pita and grilled chicken with vegetables" onerror="var l=this.closest('li'),t=l.parentNode;l.remove();if(!t.children.length)t.closest('section').remove()"></div></div><h3>Learn how to fuel</h3><p>Recipes from my kitchen, plus a simple guide to macros.</p></li>
+    <li><div class="ph-f"><div class="ph-s"><div class="ph-b"><span aria-hidden="true">9:41</span><svg viewBox="0 0 46 12" width="46" height="12" fill="#fff" aria-hidden="true"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.5" y="5" width="3" height="7" rx="1"/><rect x="9" y="2.5" width="3" height="9.5" rx="1"/><rect x="13.5" y="0" width="3" height="12" rx="1"/><rect x="23.5" y=".5" width="19" height="11" rx="3" fill="none" stroke="#fff" opacity=".6"/><rect x="25.5" y="2.5" width="15" height="7" rx="1.5"/><rect x="43.5" y="4" width="1.8" height="4" rx=".9" opacity=".6"/></svg></div><img src="phone_6_rec.jpg" width="640" height="1296" loading="lazy" decoding="async" alt="Recover page with a readiness check and a sleep chart" onerror="var l=this.closest('li'),t=l.parentNode;l.remove();if(!t.children.length)t.closest('section').remove()"></div></div><h3>Recover well</h3><p>Check in, see your sleep, and know when to push.</p></li>
+    <li><div class="ph-f"><div class="ph-s"><div class="ph-b"><span aria-hidden="true">9:41</span><svg viewBox="0 0 46 12" width="46" height="12" fill="#fff" aria-hidden="true"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.5" y="5" width="3" height="7" rx="1"/><rect x="9" y="2.5" width="3" height="9.5" rx="1"/><rect x="13.5" y="0" width="3" height="12" rx="1"/><rect x="23.5" y=".5" width="19" height="11" rx="3" fill="none" stroke="#fff" opacity=".6"/><rect x="25.5" y="2.5" width="15" height="7" rx="1.5"/><rect x="43.5" y="4" width="1.8" height="4" rx=".9" opacity=".6"/></svg></div><img src="phone_7_prog.jpg" width="640" height="1296" loading="lazy" decoding="async" alt="Progress page with example totals for workouts, weight pushed and personal records" onerror="var l=this.closest('li'),t=l.parentNode;l.remove();if(!t.children.length)t.closest('section').remove()"></div></div><h3>Watch yourself get stronger</h3><p>Every workout you log adds to your story.</p></li>
+  </ul>
+  <div class="ph-d" aria-hidden="true"></div>
+  <p class="ph-n">Example member and numbers shown.</p>
+</section>
+<script>
+(function(){var s=document.getElementById('inside'),t=s.querySelector('.ph-t'),d=s.querySelector('.ph-d'),b=s.querySelectorAll('.ph-a button');
+function step(){var l=t.children;return l.length>1?l[1].offsetLeft-l[0].offsetLeft:1}
+function upd(){var n=t.children.length;if(d.children.length!==n)d.innerHTML=new Array(n+1).join('<i></i>');var k=Math.min(n-1,Math.round(t.scrollLeft/step()));for(var i=0;i<n;i++)d.children[i].className=i===k?'on':'';b[0].disabled=t.scrollLeft<4;b[1].disabled=t.scrollLeft>t.scrollWidth-t.clientWidth-4}
+function go(x){t.scrollBy({left:x*step()*(innerWidth>860?2:1),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+b[0].onclick=function(){go(-1)};b[1].onclick=function(){go(1)};
+t.addEventListener('scroll',upd,{passive:true});t.addEventListener('error',function(){setTimeout(upd,0)},true);addEventListener('resize',upd);upd()})();
+</script>
 
 <section class="wks" id="weeks"><div class="w">
   <div class="k">The 12 weeks</div>
